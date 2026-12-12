@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelly's Automotive Repair LLC | Auto Repair in Downtown Viroqua, WI</title>
+<meta name="description" content="Kelly's Automotive Repair LLC, 126 W Jefferson St, Viroqua, WI 54665. Auto repair shop open Monday–Friday, 9:00 AM–5:00 PM. Call (608) 638-4607.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF8F1; --cream-2:#F4EEDF; --white:#FFFFFF;
+    --cobalt:#1D3B60; --cobalt-h:#142A46; --cobalt-soft:#E8EDF4;
+    --brass:#8A5809; --brass-line:#A66B11; --gold:#E5B24C;
+    --ink:#1F2937; --muted:#526071;
+    --rule:#E6DECC; --open:#1F6B3A; --open-bg:#E6F2E9; --closed:#8A3B12; --closed-bg:#F8EBDD;
+    --serif:"Fraunces", Georgia, "Times New Roman", serif;
+    --sans:"Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --shadow:0 1px 2px rgba(31,41,55,.05), 0 12px 32px -12px rgba(29,59,96,.18);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:84px}
+  body{margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden}
+  img,svg{max-width:100%}
+  a{color:var(--cobalt)}
+  :focus-visible{outline:3px solid var(--brass-line); outline-offset:3px; border-radius:6px}
+  .skip{position:absolute; left:-9999px; top:8px; background:var(--cobalt); color:#fff; padding:10px 16px; border-radius:999px; z-index:100}
+  .skip:focus{left:12px}
+  .wrap{width:min(1160px, 100% - 48px); margin-inline:auto}
+  h1,h2,h3{font-family:var(--serif); font-weight:600; color:var(--cobalt); margin:0; letter-spacing:-.01em; line-height:1.12}
+  .eyebrow{font-size:.78rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--brass)}
+
+  /* Header */
+  .site-header{position:sticky; top:0; z-index:50; background:rgba(251,248,241,.92); backdrop-filter:saturate(1.2) blur(10px); -webkit-backdrop-filter:saturate(1.2) blur(10px); border-bottom:1px solid var(--rule)}
+  .header-inner{display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:20px; min-height:76px}
+  .brand{display:inline-flex; align-items:center; gap:12px; text-decoration:none; color:var(--cobalt); justify-self:start}
+  .brand-mark{width:40px; height:40px; border-radius:50%; background:var(--cobalt); color:var(--gold); display:grid; place-items:center; font-family:var(--serif); font-weight:700; font-size:1.25rem; flex:none; box-shadow:inset 0 0 0 2px var(--cobalt), inset 0 0 0 3px var(--gold)}
+  .brand-name{font-family:var(--serif); font-weight:600; font-size:1.22rem; line-height:1.1; white-space:nowrap}
+  .brand-sub{display:block; font-family:var(--sans); font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-top:3px}
+  .nav{display:flex; gap:6px; justify-self:center}
+  .nav a{color:var(--ink); text-decoration:none; font-weight:500; font-size:.97rem; padding:8px 12px; border-radius:999px}
+  .nav a:hover{color:var(--cobalt); background:var(--cream-2)}
+  .header-actions{justify-self:end; display:flex; align-items:center; gap:10px}
+  .pill{display:inline-flex; align-items:center; justify-content:center; gap:9px; border-radius:999px; padding:12px 22px; font-weight:600; text-decoration:none; line-height:1.2; border:2px solid transparent; transition:background .15s, color .15s, border-color .15s, transform .15s; white-space:nowrap}
+  .pill-primary{background:var(--cobalt); color:#fff}
+  .pill-primary:hover{background:var(--cobalt-h)}
+  .pill-outline{background:transparent; color:var(--cobalt); border-color:var(--cobalt)}
+  .pill-outline:hover{background:var(--cobalt); color:#fff}
+  .pill-gold{background:var(--gold); color:var(--cobalt-h)}
+  .pill-gold:hover{background:#F0C46A}
+  .pill-light{background:transparent; color:#fff; border-color:rgba(255,255,255,.7)}
+  .pill-light:hover{background:#fff; color:var(--cobalt)}
+  .header-phone{padding:10px 18px; font-size:.95rem}
+  .menu-btn{display:none; width:46px; height:46px; border-radius:50%; border:2px solid var(--cobalt); background:transparent; color:var(--cobalt); cursor:pointer; align-items:center; justify-content:center}
+  .menu-btn .bar{display:block; width:18px; height:2px; background:currentColor; border-radius:2px; position:relative}
+  .menu-btn .bar::before,.menu-btn .bar::after{content:""; position:absolute; left:0; width:18px; height:2px; background:currentColor; border-radius:2px; transition:transform .2s}
+  .menu-btn .bar::before{top:-6px} .menu-btn .bar::after{top:6px}
+  .menu-btn[aria-expanded="true"] .bar{background:transparent}
+  .menu-btn[aria-expanded="true"] .bar::before{transform:translateY(6px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] .bar::after{transform:translateY(-6px) rotate(-45deg)}
+  .mobile-menu{display:none; border-top:1px solid var(--rule); background:var(--cream); padding:10px 0 18px}
+  .mobile-menu.open{display:block}
+  .mobile-menu a{display:block; padding:13px 4px; color:var(--ink); text-decoration:none; font-weight:500; border-bottom:1px solid var(--rule)}
+  .mobile-menu .pill{display:flex; margin-top:16px; color:#fff; border-bottom:none; padding:13px 22px}
+
+  /* Hero */
+  .hero{position:relative; padding:84px 0 0; text-align:center}
+  .hero::before{content:""; position:absolute; inset:0 0 120px 0; background:radial-gradient(ellipse 60% 70% at 50% 0%, #F4EBD6 0%, rgba(244,235,214,0) 70%); pointer-events:none}
+  .hero-inner{position:relative}
+  .hero .eyebrow{display:inline-flex; align-items:center; gap:14px; margin:0 0 22px}
+  .hero .eyebrow::before,.hero .eyebrow::after{content:""; width:36px; height:1px; background:var(--brass-line)}
+  .hero .eyebrow span{white-space:nowrap}
+  .hero .eyebrow{flex-wrap:wrap; justify-content:center; row-gap:4px}
+  .hero h1{font-size:clamp(2.5rem, 6vw, 4.6rem); max-width:15ch; margin:0 auto 22px; font-weight:600}
+  .hero h1 em{font-style:italic; font-weight:500; color:var(--brass)}
+  .hero .lead{max-width:60ch; margin:0 auto 34px; font-size:1.15rem; color:var(--muted)}
+  .cta-row{display:flex; justify-content:center; gap:14px; flex-wrap:wrap}
+  .cta-row .pill{padding:14px 28px; font-size:1.02rem}
+
+  .ribbon{position:relative; margin-top:64px; background:var(--white); border-radius:22px; box-shadow:var(--shadow); border:1px solid rgba(230,222,204,.7); display:grid; grid-template-columns:repeat(3,1fr); text-align:left; overflow:hidden}
+  .ribbon-item{padding:28px 32px; display:flex; gap:16px; align-items:flex-start}
+  .ribbon-item + .ribbon-item{border-left:1px solid var(--rule)}
+  .ribbon-icon{flex:none; width:44px; height:44px; border-radius:50%; background:var(--cream-2); color:var(--cobalt); display:grid; place-items:center}
+  .ribbon-icon svg{width:21px; height:21px}
+  .ribbon-label{font-size:.74rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--brass); margin:0 0 4px}
+  .ribbon-value{font-family:var(--serif); font-size:1.18rem; color:var(--cobalt); font-weight:600; line-height:1.3; margin:0}
+  .ribbon-sub{margin:4px 0 0; font-size:.93rem; color:var(--muted)}
+  .ribbon-sub a{color:var(--cobalt); font-weight:600; text-decoration:underline; text-underline-offset:3px}
+
+  .status{display:inline-flex; align-items:center; gap:7px; margin-top:8px; padding:3px 11px 3px 9px; border-radius:999px; font-size:.82rem; font-weight:600; background:var(--cream-2); color:var(--muted)}
+  .status .dot{width:8px; height:8px; border-radius:50%; background:currentColor}
+  .status.is-open{background:var(--open-bg); color:var(--open)}
+  .status.is-closed{background:var(--closed-bg); color:var(--closed)}
+
+  /* Services split */
+  section{scroll-margin-top:84px}
+  .services{padding:112px 0 104px}
+  .split{display:grid; grid-template-columns:minmax(0, 5fr) minmax(0, 7fr); gap:72px; align-items:start}
+  .intro{position:sticky; top:108px}
+  .intro h2{font-size:clamp(2.1rem, 3.6vw, 3rem); margin:14px 0 18px}
+  .intro p{color:var(--muted); margin:0 0 28px; font-size:1.05rem}
+  .callout{background:var(--white); border:1px solid var(--rule); border-left:4px solid var(--brass-line); border-radius:14px; padding:20px 22px; box-shadow:0 1px 2px rgba(31,41,55,.04)}
+  .callout p{margin:0 0 6px; color:var(--ink); font-weight:500; font-size:1rem}
+  .callout a{font-family:var(--serif); font-size:1.45rem; font-weight:600; color:var(--cobalt); text-decoration:none}
+  .callout a:hover{text-decoration:underline; text-underline-offset:4px}
+  .svc-list{list-style:none; margin:0; padding:0; border-top:1px solid var(--rule)}
+  .svc-row{display:grid; grid-template-columns:64px 1fr; gap:22px; padding:28px 6px; border-bottom:1px solid var(--rule); transition:background .15s}
+  .svc-row:hover{background:rgba(244,238,223,.55)}
+  .svc-num{font-family:var(--serif); font-style:italic; font-size:1.6rem; color:var(--brass); line-height:1.2; padding-top:2px}
+  .svc-row h3{font-size:1.45rem; margin:0 0 6px}
+  .svc-row p{margin:0; color:var(--muted); max-width:58ch}
+
+  /* Reviews banner */
+  .trust{background:var(--cobalt); color:#fff; padding:92px 0; text-align:center; position:relative; overflow:hidden}
+  .trust::before,.trust::after{content:""; position:absolute; left:0; right:0; height:4px; background:linear-gradient(90deg, transparent, var(--gold) 20%, var(--gold) 80%, transparent)}
+  .trust::before{top:14px} .trust::after{bottom:14px}
+  .trust .eyebrow{color:var(--gold)}
+  .trust h2{color:#fff; font-size:clamp(2rem, 3.6vw, 2.9rem); margin:14px auto 26px; max-width:22ch}
+  .rating-big{display:flex; align-items:center; justify-content:center; gap:22px; flex-wrap:wrap; margin-bottom:10px}
+  .rating-num{font-family:var(--serif); font-size:clamp(4.2rem, 8vw, 6rem); line-height:1; color:var(--gold); font-weight:600}
+  .rating-meta{text-align:left}
+  .stars{display:flex; gap:4px; color:var(--gold)}
+  .stars svg{width:26px; height:26px}
+  .rating-meta p{margin:6px 0 0; color:#fff; font-size:1.08rem}
+  .trust .note{color:#DCE3EE; max-width:56ch; margin:18px auto 32px}
+  .trust .cta-row .pill{padding:14px 28px}
+
+  /* Visit */
+  .visit{padding:108px 0}
+  .visit-head{text-align:center; max-width:640px; margin:0 auto 44px}
+  .visit-head h2{font-size:clamp(2.1rem, 3.6vw, 3rem); margin:12px 0 12px}
+  .visit-head p{margin:0; color:var(--muted)}
+  .cards{display:grid; grid-template-columns:1fr 1fr; gap:28px}
+  .card{background:var(--white); border-radius:22px; box-shadow:var(--shadow); border:1px solid rgba(230,222,204,.7); padding:36px 38px}
+  .card h3{font-size:1.6rem; margin:0 0 18px; display:flex; align-items:center; gap:12px}
+  .card h3 .h-icon{width:38px; height:38px; border-radius:50%; background:var(--cream-2); display:grid; place-items:center; color:var(--cobalt); flex:none}
+  .card h3 .h-icon svg{width:19px; height:19px}
+  .hours{width:100%; border-collapse:collapse}
+  .hours th,.hours td{padding:13px 4px; border-bottom:1px solid var(--rule); text-align:left; font-weight:500}
+  .hours td:last-child{text-align:right; color:var(--muted); font-variant-numeric:tabular-nums}
+  .hours tr:last-child th,.hours tr:last-child td{border-bottom:none}
+  .hours th{font-weight:500; color:var(--ink)}
+  .hours tr.is-today th,.hours tr.is-today td{color:var(--cobalt); font-weight:700}
+  .hours tr.is-today th{position:relative}
+  .today-badge{display:inline-block; margin-left:10px; font-size:.7rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; background:var(--gold); color:var(--cobalt-h); padding:2px 9px; border-radius:999px; vertical-align:middle}
+  .hours-foot{margin-top:18px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; color:var(--muted); font-size:.93rem}
+  .contact-addr{font-family:var(--serif); font-size:1.3rem; color:var(--ink); line-height:1.4; margin:0 0 18px}
+  .big-phone{display:inline-block; font-family:var(--serif); font-size:2.1rem; font-weight:600; color:var(--cobalt); text-decoration:none; margin-bottom:6px}
+  .big-phone:hover{text-decoration:underline; text-underline-offset:5px}
+  .contact-hint{margin:0 0 24px; color:var(--muted); font-size:.95rem}
+  .contact-actions{display:flex; gap:12px; flex-wrap:wrap}
+  .contact-actions .pill{padding:12px 22px}
+  .contact-note{margin:24px 0 0; padding-top:18px; border-top:1px solid var(--rule); color:var(--muted); font-size:.93rem}
+
+  /* Footer */
+  .site-footer{background:var(--cobalt-h); color:#DCE3EE; padding:52px 0 28px}
+  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:36px}
+  .footer-brand{font-family:var(--serif); font-size:1.35rem; color:#fff; font-weight:600; margin:0 0 8px}
+  .site-footer h4{margin:0 0 10px; font-size:.74rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); font-weight:600}
+  .site-footer p{margin:0 0 6px}
+  .site-footer a{color:#fff; text-decoration:underline; text-underline-offset:3px; text-decoration-color:rgba(229,178,76,.7)}
+  .site-footer a:hover{text-decoration-color:var(--gold)}
+  .footer-bottom{margin-top:36px; padding-top:18px; border-top:1px solid rgba(255,255,255,.14); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:.86rem; color:#C3CDDC}
+
+  @media (max-width: 980px){
+    .header-inner{grid-template-columns:1fr auto}
+    .nav{display:none}
+    .menu-btn{display:inline-flex}
+    .split{grid-template-columns:1fr; gap:40px}
+    .intro{position:static}
+    .ribbon{grid-template-columns:1fr}
+    .ribbon-item + .ribbon-item{border-left:none; border-top:1px solid var(--rule)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width: 760px){
+    .cards{grid-template-columns:1fr}
+  }
+  @media (max-width: 560px){
+    body{font-size:16px}
+    .wrap{width:calc(100% - 36px)}
+    .header-inner{min-height:68px; gap:10px}
+    .brand-name{font-size:1.05rem}
+    .brand-sub{font-size:.62rem}
+    .brand-mark{width:36px; height:36px; font-size:1.1rem}
+    .header-phone{display:none}
+    .hero{padding-top:56px}
+    .hero .eyebrow{gap:10px; font-size:.7rem}
+    .hero .eyebrow::before,.hero .eyebrow::after{width:20px}
+    .hero .lead{font-size:1.04rem}
+    .cta-row .pill{width:100%; max-width:340px}
+    .ribbon{margin-top:44px; border-radius:18px}
+    .ribbon-item{padding:22px 20px}
+    .services{padding:72px 0}
+    .svc-row{grid-template-columns:44px 1fr; gap:12px; padding:22px 0}
+    .svc-num{font-size:1.35rem}
+    .svc-row h3{font-size:1.28rem}
+    .trust{padding:72px 0}
+    .rating-meta{text-align:center}
+    .stars{justify-content:center}
+    .visit{padding:72px 0}
+    .card{padding:28px 22px; border-radius:18px}
+    .big-phone{font-size:1.85rem}
+    .contact-actions .pill{width:100%}
+    .footer-grid{grid-template-columns:1fr; gap:26px}
+  }
+  @media (max-width: 560px){
+    .hero .eyebrow{flex-direction:column; gap:2px}
+    .hero .eyebrow::before,.hero .eyebrow::after,.hero .eyebrow .sep{display:none}
+  }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Kelly's Automotive Repair LLC, home">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-name">Kelly's Automotive Repair<span class="brand-sub">Viroqua, Wisconsin</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Location</a>
+    </nav>
+    <div class="header-actions">
+      <a class="pill pill-primary header-phone" href="tel:6086384607">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        (608) 638-4607
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span class="bar" aria-hidden="true"></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="wrap">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a class="pill pill-primary" href="tel:6086384607">Call (608) 638-4607</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <p class="eyebrow"><span>Downtown Viroqua</span> <span class="sep" aria-hidden="true">·</span> <span>126 W Jefferson St</span></p>
+      <h1 id="hero-title">Honest auto repair right in <em>downtown Viroqua.</em></h1>
+      <p class="lead">Kelly's Automotive Repair LLC is a local auto repair shop on West Jefferson Street. Call the shop to talk through what your vehicle needs and schedule a time to bring it in.</p>
+      <div class="cta-row">
+        <a class="pill pill-primary" href="tel:6086384607">Call (608) 638-4607</a>
+        <a class="pill pill-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kelly%27s+Automotive+Repair+LLC%2C+126+W+Jefferson+St%2C+Viroqua%2C+WI+54665" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+
+      <div class="ribbon" role="list" aria-label="Shop summary">
+        <div class="ribbon-item" role="listitem">
+          <span class="ribbon-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div>
+            <p class="ribbon-label">Location</p>
+            <p class="ribbon-value">126 W Jefferson St,<br>Viroqua, WI</p>
+            <p class="ribbon-sub"><a href="https://www.google.com/maps?cid=6094113832345190006" target="_blank" rel="noopener">View on Google Maps</a></p>
+          </div>
+        </div>
+        <div class="ribbon-item" role="listitem">
+          <span class="ribbon-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div>
+            <p class="ribbon-label">Hours</p>
+            <p class="ribbon-value">Mon–Fri 9:00 AM – 5:00 PM</p>
+            <p class="ribbon-sub">Saturday &amp; Sunday closed</p>
+            <span class="status" id="status-ribbon" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Shop hours</span></span>
+          </div>
+        </div>
+        <div class="ribbon-item" role="listitem">
+          <span class="ribbon-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span>
+          <div>
+            <p class="ribbon-label">Google Rating</p>
+            <p class="ribbon-value">4.6 ★ · 41 Google Reviews</p>
+            <p class="ribbon-sub"><a href="https://www.google.com/maps?cid=6094113832345190006" target="_blank" rel="noopener">Read reviews on Google</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap split">
+      <div class="intro">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title">Everyday Auto Care &amp; Repair</h2>
+        <p>From routine maintenance to figuring out why a warning light came on, give the shop a call and describe what you're noticing. The team can let you know the next step for your vehicle.</p>
+        <div class="callout">
+          <p>Questions about your vehicle? Call</p>
+          <a href="tel:6086384607">(608) 638-4607</a>
+        </div>
+      </div>
+      <ol class="svc-list">
+        <li class="svc-row">
+          <span class="svc-num" aria-hidden="true">01</span>
+          <div><h3>Oil Changes &amp; Preventive Maintenance</h3><p>Regular oil changes and routine upkeep that help keep your vehicle running the way it should between bigger repairs.</p></div>
+        </li>
+        <li class="svc-row">
+          <span class="svc-num" aria-hidden="true">02</span>
+          <div><h3>Brakes &amp; Rotors</h3><p>Squealing, grinding, or a soft pedal? Have your brakes and rotors checked so you can stop with confidence.</p></div>
+        </li>
+        <li class="svc-row">
+          <span class="svc-num" aria-hidden="true">03</span>
+          <div><h3>Engine Diagnostics &amp; Check Engine Lights</h3><p>When a warning light comes on or something doesn't feel right, diagnostics help track down what's going on.</p></div>
+        </li>
+        <li class="svc-row">
+          <span class="svc-num" aria-hidden="true">04</span>
+          <div><h3>Steering &amp; Suspension</h3><p>Pulling to one side, clunks over bumps, or uneven tire wear can point to steering or suspension issues worth a look.</p></div>
+        </li>
+        <li class="svc-row">
+          <span class="svc-num" aria-hidden="true">05</span>
+          <div><h3>Battery &amp; Electrical Systems</h3><p>Trouble starting, dim lights, or a dead battery—especially on cold Wisconsin mornings—can be checked at the shop.</p></div>
+        </li>
+        <li class="svc-row">
+          <span class="svc-num" aria-hidden="true">06</span>
+          <div><h3>Heating &amp; A/C Repair</h3><p>Stay comfortable year-round. If the heat isn't keeping up or the A/C is blowing warm, call to have it looked at.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="trust" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <p class="eyebrow">Community Trust</p>
+      <h2 id="reviews-title">Rated by drivers in and around Viroqua</h2>
+      <div class="rating-big">
+        <span class="rating-num">4.6</span>
+        <div class="rating-meta">
+          <div class="stars" role="img" aria-label="4.6 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="half"><stop offset="60%" stop-color="#E5B24C"/><stop offset="60%" stop-color="rgba(229,178,76,.28)"/></linearGradient></defs><path fill="url(#half)" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+          </div>
+          <p>4.6 ★ average across 41 Google reviews</p>
+        </div>
+      </div>
+      <p class="note">See what customers have shared, or stop by the shop's Facebook page for updates.</p>
+      <div class="cta-row">
+        <a class="pill pill-gold" href="https://www.google.com/maps?cid=6094113832345190006" target="_blank" rel="noopener">Read Reviews on Google</a>
+        <a class="pill pill-light" href="https://www.facebook.com/pages/Kellys-Auto-Repair-LLC/1607511479514180" target="_blank" rel="noopener">Visit on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-head">
+        <p class="eyebrow">Visit the Shop</p>
+        <h2 id="visit-title">Hours &amp; Location</h2>
+        <p>Find Kelly's Automotive Repair on West Jefferson Street in downtown Viroqua.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3><span class="h-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Shop Hours</h3>
+          <table class="hours">
+            <caption class="skip" style="position:absolute">Weekly hours</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>9:00 AM – 5:00 PM</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>9:00 AM – 5:00 PM</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>9:00 AM – 5:00 PM</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>9:00 AM – 5:00 PM</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>9:00 AM – 5:00 PM</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>Closed</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <div class="hours-foot">
+            <span class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Shop hours</span></span>
+            <span>Hours shown in Central Time.</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3><span class="h-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Contact &amp; Directions</h3>
+          <p class="contact-addr">126 W Jefferson St<br>Viroqua, WI 54665</p>
+          <a class="big-phone" href="tel:6086384607">(608) 638-4607</a>
+          <p class="contact-hint">Call the shop directly with questions or to schedule service.</p>
+          <div class="contact-actions">
+            <a class="pill pill-primary" href="https://www.google.com/maps?cid=6094113832345190006" target="_blank" rel="noopener">Open in Google Maps</a>
+            <a class="pill pill-outline" href="https://www.facebook.com/pages/Kellys-Auto-Repair-LLC/1607511479514180" target="_blank" rel="noopener">Facebook Page</a>
+          </div>
+          <p class="contact-note">Prefer to message? Reach out through the shop's Facebook page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Kelly's Automotive Repair LLC</p>
+        <p>Auto repair shop in downtown Viroqua, Wisconsin.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>126 W Jefferson St<br>Viroqua, WI 54665</p>
+        <p><a href="tel:6086384607">(608) 638-4607</a></p>
+      </div>
+      <div>
+        <h4>Hours &amp; Links</h4>
+        <p>Mon–Fri: 9:00 AM – 5:00 PM<br>Sat–Sun: Closed</p>
+        <p><a href="https://www.google.com/maps?cid=6094113832345190006" target="_blank" rel="noopener">Google Maps</a> · <a href="https://www.facebook.com/pages/Kellys-Auto-Repair-LLC/1607511479514180" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Kelly's Automotive Repair LLC</span>
+      <span>Preview website concept — not the shop's official website.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Mobile menu
+  var btn = document.querySelector('.menu-btn');
+  var menu = document.getElementById('mobile-menu');
+  function setMenu(open) {
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.classList.toggle('open', open);
+  }
+  btn.addEventListener('click', function () { setMenu(btn.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 980) setMenu(false); });
+
+  // Live hours in Central Time
+  var DAYS = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  function centralNow() {
+    var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    var o = {};
+    parts.forEach(function (p) { o[p.type] = p.value; });
+    return { day: DAYS[o.weekday], minutes: (parseInt(o.hour, 10) % 24) * 60 + parseInt(o.minute, 10) };
+  }
+  function update() {
+    var now = centralNow();
+    var weekday = now.day >= 1 && now.day <= 5;
+    var open = weekday && now.minutes >= 9 * 60 && now.minutes < 17 * 60;
+    var text;
+    if (open) text = 'Open now · Closes 5:00 PM';
+    else if (weekday && now.minutes < 9 * 60) text = 'Closed now · Opens 9:00 AM';
+    else if (now.day === 5 || now.day === 6 || now.day === 0) text = 'Closed now · Opens 9:00 AM Mon';
+    else text = 'Closed now · Opens 9:00 AM tomorrow';
+    document.querySelectorAll('[data-status]').forEach(function (el) {
+      el.classList.toggle('is-open', open);
+      el.classList.toggle('is-closed', !open);
+      el.querySelector('[data-status-text]').textContent = text;
+    });
+    document.querySelectorAll('.hours tr[data-day]').forEach(function (tr) {
+      var isToday = parseInt(tr.getAttribute('data-day'), 10) === now.day;
+      tr.classList.toggle('is-today', isToday);
+      var th = tr.querySelector('th');
+      var badge = th.querySelector('.today-badge');
+      if (isToday && !badge) {
+        badge = document.createElement('span');
+        badge.className = 'today-badge';
+        badge.textContent = 'Today';
+        th.appendChild(badge);
+      } else if (!isToday && badge) {
+        badge.remove();
+      }
+    });
+  }
+  update();
+  setInterval(update, 60000);
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

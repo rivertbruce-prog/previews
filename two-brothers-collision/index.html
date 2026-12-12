@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Brother's Collision LLC | Auto Body &amp; Collision Repair in Viroqua, WI</title>
+<meta name="description" content="Two Brother's Collision LLC is a local auto body and collision repair shop at 860 N Main St, Viroqua, WI. Rated 4.5 stars across 50 Google reviews. Call (608) 638-2838.">
+<meta name="theme-color" content="#1B3A2A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B3A2A'/%3E%3Cpath d='M5 21v-3l2.2-4.6A2 2 0 0 1 9 12.2h14a2 2 0 0 1 1.8 1.2L27 18v3h-2a2 2 0 1 1-4 0h-10a2 2 0 1 1-4 0H5z' fill='%23D9BE92'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1B3A2A; --char:#224633; --slate:#2A5239; --steel:#3C6449;
+    --paper:#F3EBDD; --paper-2:#E9DDC9; --line:#DCCDB5; --line-dark:rgba(255,255,255,.10);
+    --text:#2B211A; --muted:#655546; --muted-light:#D8CBB6;
+    --accent:#245C3D; --accent-2:#D9BE92; --accent-soft:#EFE1C8;
+    --star:#E8A317; --ok:#1F7A4D;
+    --font-body:'Barlow',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --font-head:'Barlow Condensed','Arial Narrow','Roboto Condensed',Impact,system-ui,sans-serif;
+    --radius:16px; --shadow:0 18px 40px -22px rgba(43,33,26,.35);
+    --wrap:1180px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--font-body);color:var(--text);background:var(--paper);font-size:17px;line-height:1.6;overflow-x:hidden}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--font-head);line-height:1.02;letter-spacing:.005em;margin:0;text-transform:uppercase;font-weight:700}
+  p{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  :focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:4px}
+  .wrap{width:min(100% - 40px,var(--wrap));margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;z-index:100}
+  .skip:focus{left:8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+  .eyebrow::before{content:"";width:28px;height:2px;background:currentColor;display:inline-block}
+  .section{padding:96px 0}
+  .section-head{max-width:680px;margin-bottom:48px}
+  .section-head h2{font-size:clamp(2.3rem,4.2vw,3.4rem);margin:14px 0 14px;color:var(--ink)}
+  .section-head p{color:var(--muted);font-size:1.1rem}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:10px;font-weight:700;font-size:1.02rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease,color .15s ease;line-height:1.2;white-space:nowrap;font-family:inherit}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:#7A4E2D;color:#fff;border-color:#7A4E2D}
+  .btn-primary:hover{background:#633E22;border-color:#633E22}
+  .btn-outline{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+  .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+  .btn-dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn-dark:hover{background:var(--slate)}
+  .btn-light{background:#fff;color:var(--ink);border-color:#fff}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+  .btn-ghost:hover{border-color:var(--ink)}
+
+  /* Top bar */
+  .topbar{background:#2A1D14;color:#DCCFBA;font-size:.9rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:38px;padding:6px 0}
+  .topbar span,.topbar a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+  .topbar svg{width:15px;height:15px;color:var(--accent-2);flex:none}
+  .topbar .tb-right{display:flex;gap:22px}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:50;background:rgba(27,58,42,.96);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line-dark)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+  .brand-mark{width:44px;height:44px;border-radius:11px;background:linear-gradient(145deg,#8A5A34,#5E3B22);display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+  .brand-mark svg{width:28px;height:28px}
+  .brand-name{font-family:var(--font-head);font-weight:700;text-transform:uppercase;font-size:1.55rem;line-height:1;letter-spacing:.02em;display:block}
+  .brand-sub{display:block;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-light);margin-top:4px;font-weight:600}
+  .nav-links{display:flex;align-items:center;gap:6px}
+  .nav-links a.link{color:#E6DCCA;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;font-size:1rem}
+  .nav-links a.link:hover{color:#fff;background:rgba(255,255,255,.06)}
+  .nav-links .btn{margin-left:10px;padding:11px 18px}
+  .menu-toggle{display:none;width:46px;height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center}
+  .menu-toggle svg{width:24px;height:24px}
+  .menu-toggle .i-close{display:none}
+  .menu-toggle[aria-expanded="true"] .i-close{display:block}
+  .menu-toggle[aria-expanded="true"] .i-open{display:none}
+
+  /* Hero */
+  .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;isolation:isolate}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+      radial-gradient(900px 500px at 85% 20%,rgba(196,154,98,.20),transparent 60%),
+      radial-gradient(700px 500px at 0% 100%,rgba(92,64,44,.35),transparent 60%),
+      linear-gradient(160deg,#21422F 0%,#173324 60%,#2A1D14 100%)}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;background-image:
+      linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;
+      -webkit-mask-image:linear-gradient(to bottom,#000,transparent 85%);mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:84px 0 96px}
+  .hero .eyebrow{color:#E2C69A}
+  .hero h1{font-size:clamp(3rem,6.2vw,5.1rem);font-weight:800;margin:18px 0 20px;letter-spacing:.002em}
+  .hero h1 .accent{color:#E2C69A;display:block}
+  .hero-lead{font-size:1.2rem;color:#D9CCB7;max-width:560px}
+  .rating-badge{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:10px 16px 10px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:600;transition:background .15s ease,border-color .15s ease}
+  .rating-badge:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
+  .g-logo{width:26px;height:26px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+  .g-logo svg{width:16px;height:16px}
+  .stars{display:inline-flex;gap:2px;color:var(--star)}
+  .stars svg{width:17px;height:17px}
+  .rating-badge .sep{width:1px;height:18px;background:rgba(255,255,255,.2)}
+  .rating-badge small{font-weight:600;color:#D9CCB7;font-size:.95rem}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .hero-ctas .btn{padding:14px 18px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:32px;color:#D8CBB6;font-size:.98rem}
+  .hero-meta li{display:flex;align-items:center;gap:9px}
+  .hero-meta svg{width:18px;height:18px;color:var(--accent-2);flex:none}
+
+  /* Hero visual */
+  .hero-visual{position:relative}
+  .visual-card{position:relative;border-radius:22px;background:linear-gradient(160deg,#2A4B37,#1B3527);border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 80px -30px rgba(0,0,0,.7);overflow:hidden;aspect-ratio:5/4.3}
+  .visual-card .art{position:absolute;inset:0;width:100%;height:100%}
+  .visual-tag{position:absolute;left:20px;top:20px;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(42,29,20,.78);border:1px solid rgba(255,255,255,.14);font-size:.85rem;font-weight:600;color:#EDE3D2;backdrop-filter:blur(6px)}
+  .visual-tag svg{width:15px;height:15px;color:var(--accent-2)}
+  .float-card{position:absolute;right:-14px;bottom:-22px;background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center;min-width:250px;border:1px solid var(--line)}
+  .float-card .ic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);display:grid;place-items:center;color:var(--accent);flex:none}
+  .float-card .ic svg{width:22px;height:22px}
+  .float-card strong{display:block;font-family:var(--font-head);font-size:1.35rem;text-transform:uppercase;line-height:1}
+  .float-card span{display:block;color:var(--muted);font-size:.92rem;margin-top:3px}
+
+  /* Services */
+  .services{background:var(--paper)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;position:relative;overflow:hidden}
+  .svc::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+  .svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#CDBB9F}
+  .svc:hover::after{transform:scaleX(1)}
+  .svc-ic{width:54px;height:54px;border-radius:14px;background:#3B2A1E;color:#E2C69A;display:grid;place-items:center;margin-bottom:22px}
+  .svc-ic svg{width:28px;height:28px}
+  .svc h3{font-size:1.65rem;color:var(--ink);margin-bottom:10px}
+  .svc p{color:var(--muted)}
+
+  /* Process */
+  .process{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .process::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 100% 0%,rgba(196,154,98,.14),transparent 60%)}
+  .process .wrap{position:relative}
+  .process .section-head h2{color:#fff}
+  .process .section-head p{color:var(--muted-light)}
+  .process .eyebrow{color:#E2C69A}
+  .process-layout{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .process-layout .section-head{margin-bottom:28px}
+  .why-list{display:grid;gap:18px}
+  .why-list li{display:flex;gap:16px;padding:18px 20px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line-dark)}
+  .why-list .ic{width:40px;height:40px;border-radius:10px;background:rgba(214,180,128,.16);color:#E2C69A;display:grid;place-items:center;flex:none}
+  .why-list .ic svg{width:20px;height:20px}
+  .why-list strong{display:block;font-size:1.1rem;margin-bottom:2px}
+  .why-list span{color:var(--muted-light)}
+  .steps{display:grid;gap:18px;counter-reset:step}
+  .step{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:24px;border-radius:16px;background:var(--char);border:1px solid var(--line-dark);position:relative}
+  .step .num{width:64px;height:64px;border-radius:14px;background:#7A4E2D;color:#fff;display:grid;place-items:center;font-family:var(--font-head);font-weight:800;font-size:2rem;line-height:1}
+  .step h3{font-size:1.7rem;margin-bottom:6px}
+  .step p{color:var(--muted-light)}
+  .steps-label{font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#E2C69A;margin-bottom:16px}
+
+  /* Reviews */
+  .reviews{background:var(--paper-2)}
+  .review-card{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:44px 48px;box-shadow:var(--shadow)}
+  .score{text-align:center;padding-right:40px;border-right:1px solid var(--line)}
+  .score .big{font-family:var(--font-head);font-weight:800;font-size:5.4rem;line-height:.9;color:var(--ink)}
+  .score .stars{margin-top:10px;justify-content:center}
+  .score .stars svg{width:22px;height:22px}
+  .score .count{margin-top:8px;color:var(--muted);font-weight:600}
+  .review-copy h2{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--ink);margin-bottom:12px}
+  .review-copy p{color:var(--muted);font-size:1.08rem;max-width:520px}
+  .review-copy .g-row{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);margin-bottom:12px}
+  .review-copy .g-row .g-logo{background:#fff;border:1px solid var(--line)}
+  .review-actions{display:flex;flex-direction:column;gap:10px}
+
+  /* Contact */
+  .contact{background:var(--paper)}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .info-card{background:var(--ink);color:#fff;border-radius:20px;padding:34px;position:relative;overflow:hidden}
+  .info-card::before{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(196,154,98,.24),transparent 70%)}
+  .info-card h3{font-size:1.9rem;margin-bottom:22px;position:relative}
+  .info-list{display:grid;gap:20px;position:relative}
+  .info-list li{display:flex;gap:16px}
+  .info-list .ic{width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,.07);border:1px solid var(--line-dark);display:grid;place-items:center;color:#E2C69A;flex:none}
+  .info-list .ic svg{width:20px;height:20px}
+  .info-list .lbl{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-light);font-weight:700;margin-bottom:3px}
+  .info-list a{color:#fff;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+  .info-list a:hover{text-decoration:underline;text-underline-offset:3px}
+  .info-list address{font-style:normal;font-weight:600}
+  .hours{width:100%;border-collapse:collapse;font-size:1rem}
+  .hours td{padding:3px 0;color:#EDE3D2}
+  .hours td:last-child{text-align:right;font-weight:600}
+  .hours td.closed{color:#E2C69A}
+  .hours tr.today td{color:#fff;font-weight:700}
+  .hours tr.today td:first-child::after{content:"Today";margin-left:8px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:#fff;padding:2px 7px;border-radius:999px;vertical-align:middle;font-weight:700}
+  .map-panel{margin-top:22px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#E6D9C2;position:relative;min-height:220px}
+  .map-panel svg.map-art{width:100%;height:220px;display:block}
+  .map-panel .map-cta{position:absolute;left:50%;bottom:18px;transform:translateX(-50%)}
+  .pin{position:absolute;left:50%;top:42%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:6px}
+  .pin .dot{width:46px;height:46px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg);display:grid;place-items:center;box-shadow:0 10px 20px -8px rgba(36,92,61,.6);border:3px solid #fff}
+  .pin .dot i{width:12px;height:12px;border-radius:50%;background:#fff;display:block}
+  .pin .lbl{background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-weight:700;font-size:.88rem;white-space:nowrap;box-shadow:0 6px 16px -10px rgba(0,0,0,.4);position:absolute;top:54px;left:50%;transform:translateX(-50%)}
+
+  /* Form */
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:38px;box-shadow:var(--shadow)}
+  .form-card h3{font-size:2rem;color:var(--ink)}
+  .form-card .sub{color:var(--muted);margin:8px 0 26px}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .field{display:flex;flex-direction:column;gap:7px}
+  .field.full{grid-column:1 / -1}
+  label{font-weight:600;font-size:.95rem;color:var(--ink)}
+  label .opt{color:var(--muted);font-weight:500}
+  input,select,textarea{font:inherit;font-size:1rem;color:var(--text);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;width:100%;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease}
+  textarea{min-height:130px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 4px rgba(36,92,61,.16)}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#B42318;background:#FFF8F7}
+  .err{display:none;color:#B42318;font-size:.88rem;font-weight:600}
+  .field.invalid .err{display:block}
+  .form-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px}
+  .form-note{color:var(--muted);font-size:.92rem}
+  .form-status{display:none;margin-top:18px;padding:14px 16px;border-radius:12px;font-weight:600}
+  .form-status.show{display:block}
+  .form-status.ok{background:#E7F5EE;color:#16623D;border:1px solid #BFE3D0}
+  .form-status.bad{background:#FDECEA;color:#912018;border:1px solid #F5C6C2}
+  .form-status a{font-weight:700}
+
+  /* Footer */
+  .site-footer{background:#2A1D14;color:#D8CBB6;padding:64px 0 28px}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid var(--line-dark)}
+  .site-footer h4{font-family:var(--font-head);text-transform:uppercase;font-size:1.2rem;letter-spacing:.08em;color:#fff;margin:0 0 16px}
+  .site-footer p{max-width:340px}
+  .site-footer ul{display:grid;gap:10px}
+  .site-footer a{text-decoration:none;color:#E6DCCA}
+  .site-footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .site-footer address{font-style:normal}
+  .footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:.92rem}
+
+  /* Mobile call bar */
+
+  /* Responsive */
+  @media (max-width:1080px){
+    .hero-grid{grid-template-columns:1fr 1fr;gap:36px}
+    .process-layout{grid-template-columns:1fr;gap:40px}
+    .review-card{grid-template-columns:auto 1fr;gap:32px}
+    .review-actions{grid-column:1 / -1;flex-direction:row;flex-wrap:wrap}
+    .contact-grid{grid-template-columns:1fr;gap:32px}
+  }
+  @media (max-width:920px){
+    .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#1B3A2A;border-bottom:1px solid var(--line-dark);padding:12px 20px 20px;flex-direction:column;align-items:stretch;gap:4px;box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+    .nav-links.open{display:flex}
+    .nav-links a.link{padding:14px 12px;font-size:1.08rem;border-bottom:1px solid rgba(255,255,255,.06);border-radius:0}
+    .nav-links .btn{margin:12px 0 0;padding:14px 18px}
+    .menu-toggle{display:inline-flex}
+    .hero-grid{grid-template-columns:1fr;padding:60px 0 80px}
+    .hero-visual{max-width:560px}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wrap{width:min(100% - 32px,var(--wrap))}
+    .section{padding:68px 0}
+    .topbar{font-size:.84rem}
+    .topbar .tb-addr{display:none}
+    .topbar .wrap{justify-content:center}
+    .topbar .tb-right{gap:16px}
+    .nav{min-height:68px}
+    .brand-mark{width:40px;height:40px}
+    .brand-name{font-size:1.35rem}
+    .brand-sub{font-size:.68rem}
+    .hero-grid{padding:44px 0 76px;gap:48px}
+    .hero h1{font-size:3.1rem}
+    .hero-lead{font-size:1.08rem}
+    .rating-badge{flex-wrap:wrap;border-radius:16px;gap:8px 10px}
+    .hero-ctas .btn{flex:1 1 100%}
+    .float-card{right:10px;left:10px;bottom:-30px;min-width:0}
+    .svc-grid{grid-template-columns:1fr;gap:16px}
+    .svc{padding:24px 22px}
+    .step{grid-template-columns:52px 1fr;gap:16px;padding:20px}
+    .step .num{width:52px;height:52px;font-size:1.7rem}
+    .review-card{grid-template-columns:1fr;padding:32px 24px;gap:24px;text-align:center}
+    .score{padding:0 0 24px;border-right:0;border-bottom:1px solid var(--line)}
+    .review-copy .g-row{justify-content:center}
+    .review-actions{flex-direction:column}
+    .review-actions .btn{width:100%}
+    .info-card{padding:26px 22px}
+    .form-card{padding:26px 20px}
+    .form-grid{grid-template-columns:1fr}
+    .form-actions .btn{width:100%}
+    .footer-grid{grid-template-columns:1fr;gap:30px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-addr">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      860 N Main St, Viroqua, WI 54665
+    </span>
+    <div class="tb-right">
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Mon–Fri 8:00 AM – 5:00 PM · Sat–Sun Closed
+      </span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Two Brother's Collision LLC, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="#fff"><path d="M3.5 21.5v-3.2l2.6-5.3A2.4 2.4 0 0 1 8.3 11.6h15.4a2.4 2.4 0 0 1 2.2 1.4l2.6 5.3v3.2h-2.3a2.6 2.6 0 0 1-5.1 0H10.9a2.6 2.6 0 0 1-5.1 0H3.5Zm4.6-4.2h15.8l-1.5-3.1a.6.6 0 0 0-.5-.3H9.9a.6.6 0 0 0-.5.3l-1.3 3.1Z"/><circle cx="8.3" cy="21.6" r="1.3" fill="#E2C69A"/><circle cx="23.7" cy="21.6" r="1.3" fill="#E2C69A"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Two Brother's Collision</span>
+        <span class="brand-sub">Auto Body · Viroqua, WI</span>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <nav class="nav-links" id="primary-nav" aria-label="Primary">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#why">Why Choose Us</a>
+      <a class="link" href="#reviews">Reviews</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="btn btn-primary" href="tel:6086382838">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+        (608) 638-2838
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Local Collision &amp; Auto Body Repair</span>
+        <h1 id="hero-title">Collision Repair<span class="accent">Done Right in Viroqua</span></h1>
+        <p class="hero-lead">Two Brother's Collision LLC is your neighborhood auto body shop on North Main Street. From a dented bumper to collision damage, we'll help you understand the repairs and get your vehicle looking its best again.</p>
+
+        <a class="rating-badge" href="https://www.google.com/maps?cid=1857606571308560914" target="_blank" rel="noopener">
+          <span class="g-logo" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.3 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.7z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.7 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.3 0 11.6-2.1 15.5-5.7l-7.7-6c-2.1 1.4-4.8 2.3-7.8 2.3-6.3 0-11.6-3.8-13.5-9.3l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+          </span>
+          <strong>4.5</strong>
+          <span class="stars" aria-label="4.5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="half1"><stop offset="50%" stop-color="#E8A317"/><stop offset="50%" stop-color="rgba(255,255,255,.25)"/></linearGradient></defs><path fill="url(#half1)" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+          </span>
+          <span class="sep" aria-hidden="true"></span>
+          <small>50 Google Reviews</small>
+        </a>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:6086382838">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+            Call (608) 638-2838
+          </a>
+          <a class="btn btn-outline" href="#estimate">Request an Estimate</a>
+          <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Two+Brother%27s+Collision+LLC%2C+860+N+Main+St%2C+Viroqua%2C+WI+54665" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8-8-2Z"/></svg>
+            Get Directions
+          </a>
+        </div>
+
+        <ul class="hero-meta">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            860 N Main St, Viroqua
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Mon–Fri 8:00 AM – 5:00 PM
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <svg class="art" viewBox="0 0 600 516" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCC49C"/><stop offset=".45" stop-color="#C4A67A"/><stop offset="1" stop-color="#9C7C52"/></linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4ECDC" stop-opacity=".55"/><stop offset="1" stop-color="#8A6A45" stop-opacity=".35"/></linearGradient>
+              <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1D14" stop-opacity="0"/><stop offset="1" stop-color="#2A1D14" stop-opacity=".8"/></linearGradient>
+              <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D9BE92" stop-opacity=".30"/><stop offset="1" stop-color="#D9BE92" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="600" height="516" fill="transparent"/>
+            <ellipse cx="310" cy="300" rx="280" ry="170" fill="url(#glow)"/>
+            <!-- light beams -->
+            <g stroke="#fff" stroke-opacity=".06" stroke-width="2">
+              <path d="M60 0 180 516M200 0 300 516M340 0 420 516M480 0 540 516"/>
+            </g>
+            <!-- floor -->
+            <rect x="0" y="400" width="600" height="116" fill="#1A130D"/>
+            <path d="M0 400h600" stroke="#D9BE92" stroke-opacity=".45" stroke-width="2"/>
+            <g stroke="#fff" stroke-opacity=".05" stroke-width="1">
+              <path d="M0 430h600M0 462h600M0 496h600"/>
+            </g>
+            <!-- car shadow -->
+            <ellipse cx="300" cy="404" rx="235" ry="14" fill="#000" fill-opacity=".55"/>
+            <!-- car body -->
+            <path d="M70 372c-6-44 2-78 26-96 18-14 50-22 86-26 26-26 62-48 116-50 66-2 112 22 142 54 30 4 62 12 80 26 18 14 24 44 20 78-2 14-10 22-24 22H94c-14 0-22-8-24-8Z" fill="url(#body)" stroke="#EBDABB" stroke-width="1.5"/>
+            <!-- roof highlight -->
+            <path d="M196 246c26-24 60-42 106-44 60-2 102 20 130 48" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/>
+            <!-- windows -->
+            <path d="M214 248c22-20 50-34 88-36v50H206c2-5 5-10 8-14Z" fill="url(#glass)" stroke="#D9CDB4" stroke-opacity=".35"/>
+            <path d="M316 212c46 0 80 16 104 38 4 4 7 8 9 12H316v-50Z" fill="url(#glass)" stroke="#D9CDB4" stroke-opacity=".35"/>
+            <!-- belt line -->
+            <path d="M92 288c60-10 130-14 210-14s160 4 214 14" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+            <!-- door seams -->
+            <path d="M308 262v112M204 264c-4 36-4 74 0 110M430 264c4 36 4 74 0 110" stroke="#5A4028" stroke-opacity=".55" stroke-width="2.5" fill="none"/>
+            <!-- handles -->
+            <rect x="270" y="300" width="26" height="6" rx="3" fill="#6B4A2E"/>
+            <rect x="330" y="300" width="26" height="6" rx="3" fill="#6B4A2E"/>
+            <!-- accent stripe -->
+            <path d="M78 340c70-8 150-12 226-12s150 4 222 12" fill="none" stroke="#6B4A2E" stroke-width="4" stroke-opacity=".9"/>
+            <!-- headlight -->
+            <path d="M500 296c14 2 26 6 32 12-4 8-16 12-32 12 2-8 2-16 0-24Z" fill="#F6E7C1" fill-opacity=".9"/>
+            <!-- taillight -->
+            <path d="M78 296c-6 6-8 16-6 26 8 0 16-1 20-3 0-8 0-16-2-23-4 0-8 0-12 0Z" fill="#7A4E2D"/>
+            <!-- wheels -->
+            <g>
+              <circle cx="168" cy="378" r="44" fill="#14100C" stroke="#3A2C21" stroke-width="3"/>
+              <circle cx="168" cy="378" r="26" fill="#3C6449" stroke="#B39A78" stroke-width="2"/>
+              <circle cx="168" cy="378" r="8" fill="#9C7C52"/>
+              <g stroke="#D8C4A3" stroke-width="3" stroke-linecap="round"><path d="M168 356v14M168 386v14M146 378h14M176 378h14"/></g>
+              <circle cx="438" cy="378" r="44" fill="#14100C" stroke="#3A2C21" stroke-width="3"/>
+              <circle cx="438" cy="378" r="26" fill="#3C6449" stroke="#B39A78" stroke-width="2"/>
+              <circle cx="438" cy="378" r="8" fill="#9C7C52"/>
+              <g stroke="#D8C4A3" stroke-width="3" stroke-linecap="round"><path d="M438 356v14M438 386v14M416 378h14M446 378h14"/></g>
+            </g>
+            <!-- reflection -->
+            <rect x="0" y="400" width="600" height="116" fill="url(#floor)" opacity=".4"/>
+          </svg>
+          <span class="visual-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            860 N Main St · Viroqua, WI
+          </span>
+        </div>
+        <div class="float-card">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <span>
+            <strong>Mon–Fri · 8 AM – 5 PM</strong>
+            <span>Closed Saturday &amp; Sunday</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our Services</span>
+        <h2 id="svc-title">Auto Body &amp; Collision Repair Services</h2>
+        <p>Whether you've been in an accident or just picked up a parking-lot dent, we're here to help Viroqua-area drivers get back on the road. Call us to talk through the damage to your vehicle.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <div class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v-3l2-4.5A2 2 0 0 1 6.8 7.3h10.4A2 2 0 0 1 19 8.5L21 13v3"/><path d="M3 16h18v2a1 1 0 0 1-1 1h-1.5M5.5 19H4a1 1 0 0 1-1-1v-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/><path d="m11 9 1.5 2.5L11 14"/></svg></div>
+          <h3>Collision Repair</h3>
+          <p>Repair of body damage from accidents and impacts, with the goal of restoring your vehicle's appearance and fit.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c0-2 1-3 3-3h12c2 0 3 1 3 3v4H3v-4Z"/><path d="M5 16v2M19 16v2"/><path d="M9.5 10.5c1 1.5 3.5 1.5 4.5 0"/><path d="M12 4v2M7 5l1 1.5M17 5l-1 1.5"/></svg></div>
+          <h3>Dent &amp; Bumper Repair</h3>
+          <p>Dents, dings, and damaged bumpers repaired so your vehicle looks clean and cared for again.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h11a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4V4Z"/><path d="M17 7h2a1 1 0 0 1 1 1v3a2 2 0 0 1-2 2h-6v3"/><rect x="10.5" y="16" width="3" height="5" rx="1"/></svg></div>
+          <h3>Auto Body Painting &amp; Color Matching</h3>
+          <p>Refinishing and paint work matched to your vehicle's color so repairs blend in with the rest of the body.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M8 7v10M12 7v10M16 7v10"/><path d="M3 12h18"/></svg></div>
+          <h3>Frame &amp; Structural Straightening</h3>
+          <p>Straightening and structural repair for vehicles whose frame or body structure was affected in a collision.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Insurance Claim Coordination</h3>
+          <p>Dealing with a claim after an accident can be stressful. Talk with us about your repair and we'll help you work through the process.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8a1 1 0 0 1 1 1v1h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2V4a1 1 0 0 1 1-1Z"/><path d="M9 5h6"/><path d="M8 11h8M8 15h5"/></svg></div>
+          <h3>Damage Estimates</h3>
+          <p>Stop by or reach out for an estimate on your vehicle's damage, so you know what the repair involves before work begins.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY / PROCESS -->
+  <section class="section process" id="why" aria-labelledby="why-title">
+    <div class="wrap process-layout">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 id="why-title">Why Viroqua Drivers Choose Us</h2>
+          <p>A local shop that's easy to reach, easy to talk to, and rated 4.5 stars by 50 Google reviewers.</p>
+        </div>
+        <ul class="why-list">
+          <li>
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><strong>Right here in Viroqua</strong><span>Find us at 860 N Main St, close to home for drivers across Vernon County.</span></span>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg></span>
+            <span><strong>Trusted by local customers</strong><span>4.5-star average across 50 Google reviews. Read what drivers say on Google Maps.</span></span>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"/></svg></span>
+            <span><strong>Clear communication</strong><span>Call, email, or stop in during shop hours to talk through your damage and estimate.</span></span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <p class="steps-label">How it works</p>
+        <ol class="steps" style="list-style:none;padding:0;margin:0">
+          <li class="step">
+            <span class="num" aria-hidden="true">1</span>
+            <div><h3>Bring It In for an Estimate</h3><p>Call ahead or stop by the shop so we can look over the damage and go over an estimate with you.</p></div>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true">2</span>
+            <div><h3>Expert Repair &amp; Paint</h3><p>Our team repairs the damage and refinishes the affected areas to match your vehicle.</p></div>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true">3</span>
+            <div><h3>Back on the Road</h3><p>Pick up your vehicle and get back to your daily drive around Viroqua and beyond.</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="review-card">
+        <div class="score">
+          <div class="big">4.5</div>
+          <div class="stars" aria-label="4.5 out of 5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="half2"><stop offset="50%" stop-color="#E8A317"/><stop offset="50%" stop-color="#E0D3BD"/></linearGradient></defs><path fill="url(#half2)" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+          </div>
+          <div class="count">50 Google reviews</div>
+        </div>
+        <div class="review-copy">
+          <div class="g-row">
+            <span class="g-logo" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.3 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.7z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.7 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.3 0 11.6-2.1 15.5-5.7l-7.7-6c-2.1 1.4-4.8 2.3-7.8 2.3-6.3 0-11.6-3.8-13.5-9.3l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg></span>
+            Google Reviews
+          </div>
+          <h2 id="rev-title">Rated 4.5 Stars by Local Drivers</h2>
+          <p>Two Brother's Collision LLC holds a 4.5-star rating across 50 reviews on Google. See what customers have shared about their experience, straight from the source.</p>
+        </div>
+        <div class="review-actions">
+          <a class="btn btn-dark" href="https://www.google.com/maps?cid=1857606571308560914" target="_blank" rel="noopener">
+            Read Reviews on Google
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact &amp; Location</span>
+        <h2 id="contact-title">Get in Touch With Our Shop</h2>
+        <p>Call, email, or send an estimate request below. We're on North Main Street in Viroqua, open weekdays.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="info-card">
+            <h3>Two Brother's Collision LLC</h3>
+            <ul class="info-list">
+              <li>
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <span><span class="lbl">Address</span><address>860 N Main St<br>Viroqua, WI 54665</address><a href="https://www.google.com/maps?cid=1857606571308560914" target="_blank" rel="noopener" style="color:#E2C69A;font-size:.95rem">View on Google Maps →</a></span>
+              </li>
+              <li>
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+                <span><span class="lbl">Phone</span><a href="tel:6086382838">(608) 638-2838</a></span>
+              </li>
+              <li>
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                <span><span class="lbl">Email</span><a href="mailto:TwoBrothersCollision@outlook.com">TwoBrothersCollision@outlook.com</a></span>
+              </li>
+              <li>
+                <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <span style="flex:1"><span class="lbl">Shop Hours</span>
+                  <table class="hours" aria-label="Shop hours">
+                    <tbody>
+                      <tr data-day="1"><td>Monday</td><td>8:00 AM – 5:00 PM</td></tr>
+                      <tr data-day="2"><td>Tuesday</td><td>8:00 AM – 5:00 PM</td></tr>
+                      <tr data-day="3"><td>Wednesday</td><td>8:00 AM – 5:00 PM</td></tr>
+                      <tr data-day="4"><td>Thursday</td><td>8:00 AM – 5:00 PM</td></tr>
+                      <tr data-day="5"><td>Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+                      <tr data-day="6"><td>Saturday</td><td class="closed">Closed</td></tr>
+                      <tr data-day="0"><td>Sunday</td><td class="closed">Closed</td></tr>
+                    </tbody>
+                  </table>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="map-panel">
+            <svg class="map-art" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="600" height="220" fill="#E6D9C2"/>
+              <g fill="#F1E7D5"><rect x="30" y="20" width="120" height="60" rx="4"/><rect x="180" y="20" width="90" height="60" rx="4"/><rect x="330" y="20" width="110" height="60" rx="4"/><rect x="470" y="20" width="110" height="60" rx="4"/><rect x="30" y="140" width="120" height="60" rx="4"/><rect x="180" y="140" width="90" height="60" rx="4"/><rect x="330" y="140" width="110" height="60" rx="4"/><rect x="470" y="140" width="110" height="60" rx="4"/></g>
+              <g stroke="#fff" stroke-width="18"><path d="M0 110h600"/><path d="M165 0v220M315 0v220M455 0v220"/></g>
+              <g stroke="#CDBB9C" stroke-width="1.5" stroke-dasharray="10 10"><path d="M0 110h600"/><path d="M165 0v220M315 0v220M455 0v220"/></g>
+              <text x="176" y="212" font-family="Barlow, sans-serif" font-size="12" font-weight="600" fill="#7A6550" transform="rotate(-90 176 212)">N Main St</text>
+            </svg>
+            <div class="pin" aria-hidden="true"><span class="dot"><i></i></span><span class="lbl">Two Brother's Collision</span></div>
+            <a class="btn btn-dark map-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Two+Brother%27s+Collision+LLC%2C+860+N+Main+St%2C+Viroqua%2C+WI+54665" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8-8-2Z"/></svg>
+              Get Directions
+            </a>
+          </div>
+        </div>
+
+        <div class="form-card" id="estimate">
+          <h3>Request an Estimate</h3>
+          <p class="sub">Tell us a little about your vehicle and the damage. Submitting opens your email app with the details filled in, ready to send to our shop.</p>
+          <form id="estimate-form" action="mailto:TwoBrothersCollision@outlook.com" method="post" enctype="text/plain" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required>
+                <span class="err" id="e-name">Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+                <span class="err" id="e-phone">Please enter a phone number we can reach you at.</span>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span class="opt">(optional)</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email">
+                <span class="err" id="e-email">Please enter a valid email address.</span>
+              </div>
+              <div class="field">
+                <label for="f-vehicle">Vehicle <span class="opt">(year, make, model)</span></label>
+                <input id="f-vehicle" name="vehicle" type="text" placeholder="e.g. 2016 Ford F-150">
+              </div>
+              <div class="field full">
+                <label for="f-service">What do you need help with?</label>
+                <select id="f-service" name="service">
+                  <option>Collision repair</option>
+                  <option>Dent or bumper repair</option>
+                  <option>Auto body painting / color matching</option>
+                  <option>Frame or structural straightening</option>
+                  <option>Insurance claim question</option>
+                  <option>Damage estimate</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="f-message">Describe the damage</label>
+                <textarea id="f-message" name="message" required placeholder="Where is the damage, and how did it happen?"></textarea>
+                <span class="err" id="e-message">Please briefly describe the damage.</span>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+                Send Estimate Request
+              </button>
+              <span class="form-note">Prefer to talk? Call <a href="tel:6086382838">(608) 638-2838</a>.</span>
+            </div>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:16px">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="#fff"><path d="M3.5 21.5v-3.2l2.6-5.3A2.4 2.4 0 0 1 8.3 11.6h15.4a2.4 2.4 0 0 1 2.2 1.4l2.6 5.3v3.2h-2.3a2.6 2.6 0 0 1-5.1 0H10.9a2.6 2.6 0 0 1-5.1 0H3.5Zm4.6-4.2h15.8l-1.5-3.1a.6.6 0 0 0-.5-.3H9.9a.6.6 0 0 0-.5.3l-1.3 3.1Z"/><circle cx="8.3" cy="21.6" r="1.3" fill="#E2C69A"/><circle cx="23.7" cy="21.6" r="1.3" fill="#E2C69A"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Two Brother's Collision</span>
+            <span class="brand-sub">Auto Body · Viroqua, WI</span>
+          </span>
+        </a>
+        <p>Local auto body and collision repair at 860 N Main St in Viroqua, Wisconsin. Rated 4.5 stars across 50 Google reviews.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><address>860 N Main St<br>Viroqua, WI 54665</address></li>
+          <li><a href="tel:6086382838">(608) 638-2838</a></li>
+          <li><a href="mailto:TwoBrothersCollision@outlook.com">TwoBrothersCollision@outlook.com</a></li>
+          <li><a href="https://www.google.com/maps?cid=1857606571308560914" target="_blank" rel="noopener">View on Google Maps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Monday – Friday: 8:00 AM – 5:00 PM</li>
+          <li>Saturday – Sunday: Closed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Two Brother's Collision LLC. All rights reserved.</span>
+      <span>Viroqua, Wisconsin</span>
+    </div>
+  </div>
+</footer>
+
+
+
+<script>
+(function(){
+  // Mobile menu
+  var toggle = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('primary-nav');
+  function setMenu(open){
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  toggle.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); toggle.focus(); } });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 920) setMenu(false); });
+
+  // Footer year
+  var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+
+  // Highlight today in hours table
+  var today = new Date().getDay();
+  var row = document.querySelector('.hours tr[data-day="' + today + '"]');
+  if (row) row.classList.add('today');
+
+  // Estimate form -> mailto
+  var form = document.getElementById('estimate-form');
+  var status = document.getElementById('form-status');
+  function check(id, ok){
+    var el = document.getElementById(id);
+    el.closest('.field').classList.toggle('invalid', !ok);
+    el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    return ok;
+  }
+  ['f-name','f-phone','f-email','f-message'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', function(){
+      this.closest('.field').classList.remove('invalid');
+      this.setAttribute('aria-invalid','false');
+    });
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    var email = form.email.value.trim();
+    var vehicle = form.vehicle.value.trim();
+    var service = form.service.value;
+    var message = form.message.value.trim();
+    var digits = phone.replace(/\D/g, '');
+    var results = [
+      check('f-name', name.length > 0),
+      check('f-phone', digits.length >= 7),
+      check('f-email', email === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)),
+      check('f-message', message.length > 0)
+    ];
+    if (results.indexOf(false) !== -1) {
+      status.className = 'form-status show bad';
+      status.textContent = 'Please fix the highlighted fields and try again.';
+      var first = form.querySelector('.field.invalid input, .field.invalid textarea');
+      if (first) first.focus();
+      return;
+    }
+    var subject = 'Estimate Request – ' + name + (vehicle ? ' (' + vehicle + ')' : '');
+    var body = [
+      'Name: ' + name,
+      'Phone: ' + phone,
+      'Email: ' + (email || 'Not provided'),
+      'Vehicle: ' + (vehicle || 'Not provided'),
+      'Service needed: ' + service,
+      '',
+      'Damage description:',
+      message
+    ].join('\n');
+    var href = 'mailto:TwoBrothersCollision@outlook.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    status.className = 'form-status show ok';
+    status.innerHTML = 'Thanks, ' + name.replace(/[<>&]/g, '') + '! Your email app should open with your request filled in. If it doesn\'t, email <a href="' + href + '">TwoBrothersCollision@outlook.com</a> or call <a href="tel:6086382838">(608) 638-2838</a>.';
+    window.location.href = href;
+  });
+})();
+</script>
+</body>
+</html>

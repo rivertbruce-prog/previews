@@ -3,258 +3,228 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pro-Mechanical Services | Auto &amp; Small Engine Repair in Viroqua, WI</title>
-<meta name="description" content="Pro-Mechanical Services is a local auto repair and small engine shop at S5565 US-14, Viroqua, WI. Rated 5.0 stars across 8 Google reviews. Call (608) 632-7388.">
+<title>Pro-Mechanical Services | Auto &amp; Small Engine Repair · Viroqua, WI</title>
+<meta name="description" content="Pro-Mechanical Services: auto repair and lawn, garden &amp; small engine repair at S5565 US-14, Viroqua, WI. Rated 5.0 stars across 8 Google reviews. Call (608) 632-7388.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#102438;
-  --navy-deep:#0B1A29;
-  --navy-soft:#1B3550;
-  --steel:#2C4A66;
-  --bg:#F4F6F8;
-  --surface:#FFFFFF;
-  --line:#D9E0E7;
-  --text:#1B2836;
-  --muted:#4B5968;
-  --on-dark:#E6ECF2;
-  --on-dark-muted:#B9C6D3;
-  --amber:#F5A524;
-  --amber-hover:#E0951A;
-  --rust:#9A4B0A;
-  --rust-hover:#7C3C08;
-  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --font-head:"Barlow Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;
+  --paper:#FAF9F6;
+  --stone:#F3F1EC;
+  --white:#FFFFFF;
+  --rule:#DDD9D0;
+  --rule-strong:#C9C4B9;
+  --ink:#161618;
+  --slate:#52525B;
+  --red:#C81E1E;
+  --red-hover:#A11616;
+  --green:#166534;
+  --green-bg:#E7F3EA;
+  --display:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"DM Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,svg{max-width:100%;display:block}
-a{color:var(--rust)}
-h1,h2,h3{font-family:var(--font-head);letter-spacing:.01em;line-height:1.08;margin:0 0 .5em;color:var(--navy)}
-h1{font-size:clamp(2.6rem,5.4vw,4.4rem);font-weight:700;text-transform:uppercase}
-h2{font-size:clamp(2rem,3.4vw,2.9rem);font-weight:700;text-transform:uppercase}
-h3{font-size:1.45rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
-p{margin:0 0 1em}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:var(--navy);padding:10px 16px;z-index:100;font-weight:600}
-.skip:focus{left:8px;top:8px}
-:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-
-/* Top bar */
-.topbar{background:var(--navy-deep);color:var(--on-dark);font-size:.86rem}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:38px;flex-wrap:wrap;padding-block:6px}
-.topbar span{display:inline-flex;align-items:center;gap:7px}
-.topbar svg{width:15px;height:15px;flex:none;color:var(--amber)}
-.topbar .hrs{color:var(--on-dark)}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.02;margin:0}
+p{margin:0}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.label{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:10px;top:10px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 /* Header */
-.site-header{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:3px solid var(--amber);box-shadow:0 2px 14px rgba(0,0,0,.18)}
-.site-header .wrap{display:flex;align-items:center;gap:20px;min-height:72px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;margin-right:auto}
-.brand svg{width:46px;height:46px;flex:none}
-.brand-name{font-family:var(--font-head);font-weight:700;font-size:1.55rem;text-transform:uppercase;letter-spacing:.03em;line-height:1;color:#fff}
-.brand-sub{display:block;font-family:var(--font-body);font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-top:4px}
-.nav{display:flex;align-items:center;gap:4px}
-.nav a{color:var(--on-dark);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:6px}
-.nav a:hover{color:var(--amber)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--font-body);font-weight:700;font-size:.98rem;text-decoration:none;border-radius:8px;padding:13px 20px;border:2px solid transparent;cursor:pointer;line-height:1.2;transition:background .15s,border-color .15s,color .15s;white-space:nowrap}
-.btn svg{width:18px;height:18px;flex:none}
-.btn-amber{background:var(--amber);color:var(--navy-deep);border-color:var(--amber)}
-.btn-amber:hover{background:var(--amber-hover);border-color:var(--amber-hover)}
-.btn-rust{background:var(--rust);color:#fff;border-color:var(--rust)}
-.btn-rust:hover{background:var(--rust-hover);border-color:var(--rust-hover)}
-.btn-outline-light{background:transparent;color:#fff;border-color:#8FA3B8}
-.btn-outline-light:hover{border-color:var(--amber);color:var(--amber)}
-.btn-outline-dark{background:transparent;color:var(--navy);border-color:var(--navy)}
-.btn-outline-dark:hover{background:var(--navy);color:#fff}
-.header-call{padding:10px 16px;font-size:.95rem}
-.menu-toggle{display:none;background:transparent;border:2px solid #8FA3B8;border-radius:8px;width:46px;height:44px;color:#fff;cursor:pointer;align-items:center;justify-content:center;padding:0}
-.menu-toggle svg{width:24px;height:24px}
-.menu-toggle .i-close{display:none}
-.menu-toggle[aria-expanded="true"] .i-open{display:none}
-.menu-toggle[aria-expanded="true"] .i-close{display:block}
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--rule)}
+.hdr .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.wordmark{display:inline-flex;align-items:baseline;gap:6px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:-.02em;color:var(--ink);margin-right:auto;white-space:nowrap}
+.wordmark .dot{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block}
+.wordmark small{font-family:var(--mono);font-weight:400;font-size:.66rem;letter-spacing:.14em;color:var(--slate);margin-left:6px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a:not(.btn){text-decoration:none;font-size:.94rem;font-weight:500;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+.nav a:not(.btn):hover{border-bottom-color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--body);font-weight:600;font-size:.95rem;text-decoration:none;padding:13px 20px;border:1px solid transparent;border-radius:4px;cursor:pointer;line-height:1.2;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-hover);border-color:var(--red-hover)}
+.btn-ink{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-ink:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;border-color:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--stone)}
+.btn .ph{font-family:var(--mono);font-weight:500;letter-spacing:.02em}
+.hdr .btn{padding:10px 16px;font-size:.9rem}
+.menu-btn{display:none;width:44px;height:42px;border:1px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);align-items:center;justify-content:center;cursor:pointer;padding:0}
+.menu-btn svg{width:22px;height:22px}
+.menu-btn .x{display:none}
+.menu-btn[aria-expanded="true"] .bars{display:none}
+.menu-btn[aria-expanded="true"] .x{display:block}
 
-/* Hero */
-.hero{background:var(--navy);color:var(--on-dark);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
-.hero::after{content:"";position:absolute;right:-140px;top:-160px;width:520px;height:520px;border-radius:50%;border:40px solid rgba(245,165,36,.07);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-block:72px 80px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
-.eyebrow::before{content:"";width:28px;height:3px;background:var(--amber)}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--amber)}
-.hero .lead{font-size:1.12rem;color:var(--on-dark);max-width:560px}
-.rating-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px 8px 12px;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;margin:6px 0 26px}
-.rating-badge:hover{border-color:var(--amber)}
-.stars{color:var(--amber);letter-spacing:2px;font-size:1.05rem}
-.hero-actions{display:flex;gap:12px;flex-wrap:nowrap}
-.hero-actions .btn{flex:0 0 auto}
-.hero-note{margin-top:18px;font-size:.9rem;color:var(--on-dark-muted)}
-.hero-visual{position:relative}
-.hero-visual .art{background:var(--navy-soft);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px 22px 0;overflow:hidden}
-.hours-card{position:relative;margin:-22px 18px 0;background:var(--surface);color:var(--text);border-radius:14px;padding:18px 20px;box-shadow:0 14px 34px rgba(0,0,0,.28);border-top:4px solid var(--amber)}
-.hours-card h2,.hours-card h3{font-size:1.3rem;margin-bottom:8px;display:flex;align-items:center;gap:8px}
-.hours-card h3 svg{width:20px;height:20px;color:var(--rust)}
-.hours-card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0;font-size:.95rem}
-.hours-card dt{font-weight:600;color:var(--navy)}
-.hours-card dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
-.hours-card dd.closed{color:var(--muted)}
+/* Hero bento */
+.hero{padding:72px 0 88px;border-bottom:1px solid var(--rule)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:64px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--red);margin-bottom:26px}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--red)}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.9rem);letter-spacing:-.045em;line-height:.98}
+.hero h1 span{color:var(--red)}
+.hero .sub{margin-top:26px;max-width:500px;font-size:1.12rem;color:var(--slate)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--rule);color:var(--slate)}
+.hero-meta a{text-decoration:none;border-bottom:1px solid var(--rule-strong)}
+.hero-meta a:hover{color:var(--red);border-color:var(--red)}
 
-/* Sections */
-section{padding-block:80px}
-.section-head{max-width:680px;margin-bottom:40px}
-.section-head.center{margin-inline:auto;text-align:center}
-.section-head.center .eyebrow::before{display:none}
-.section-head p{color:var(--muted);font-size:1.05rem}
-.kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-bottom:10px}
+.bento{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:auto auto;gap:14px}
+.tile{background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:24px;display:flex;flex-direction:column;min-width:0}
+.tile .label{display:block;margin-bottom:14px}
+.tile-rating{background:var(--ink);border-color:var(--ink);color:#fff;justify-content:space-between;padding:28px}
+.tile-rating .label{color:#C9C6BF}
+.big-num{font-family:var(--display);font-weight:700;font-size:clamp(4.6rem,7vw,6.4rem);line-height:.9;letter-spacing:-.06em}
+.tile-rating .stars{color:#FF5A4E;font-size:1.35rem;letter-spacing:4px;margin-top:14px}
+.tile-rating .cnt{font-family:var(--mono);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-top:10px;color:#E7E5E0}
+.tile-rating a{margin-top:34px;display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid #FF5A4E;align-self:flex-start;padding-bottom:2px}
+.tile-rating a:hover{color:#FF8A80}
+.hours-lines{display:grid;gap:8px;font-family:var(--mono);font-size:.86rem}
+.hours-lines div{display:flex;justify-content:space-between;gap:10px}
+.hours-lines .muted{color:var(--slate)}
+.status{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:16px;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid var(--rule)}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.status.open{color:var(--green);background:var(--green-bg);border-color:#BFE0C8}
+.status.closed{color:#7F1D1D;background:#FBEAEA;border-color:#F0CACA}
+.spec-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.spec-list li{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:1.08rem;letter-spacing:-.01em}
+.spec-list li::before{content:"";width:8px;height:8px;background:var(--red);flex:none}
+.tile-loc address{font-style:normal;font-family:var(--display);font-weight:600;font-size:1.12rem;line-height:1.3;letter-spacing:-.01em}
+.tile-loc a.dir{margin-top:auto;padding-top:14px;color:var(--red);font-weight:600;text-decoration:none;font-size:.95rem}
+.tile-loc a.dir:hover{text-decoration:underline}
 
-/* Services */
-.services{background:var(--bg)}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 24px;position:relative;transition:transform .15s,box-shadow .15s,border-color .15s}
-.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(16,36,56,.1);border-color:#C3CED9}
-.card::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:4px;background:var(--amber);border-radius:0 4px 4px 0}
-.icon{width:52px;height:52px;border-radius:12px;background:var(--navy);color:var(--amber);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-.icon svg{width:28px;height:28px}
-.card h3{margin-bottom:8px}
-.card p{color:var(--muted);margin:0;font-size:.97rem}
-.svc-group{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-bottom:6px}
+/* Services: two-track editorial list */
+.services{padding:96px 0;border-bottom:1px solid var(--rule)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:56px}
+.sec-head .label{display:block;margin-bottom:14px;color:var(--red)}
+.sec-head h2{font-size:clamp(2.1rem,3.8vw,3.3rem)}
+.sec-head p{color:var(--slate);font-size:1.05rem;max-width:480px;justify-self:end}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+.track-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.track-head h3{font-size:1.45rem;letter-spacing:-.02em}
+.track-head .mono{color:var(--slate);white-space:nowrap}
+.svc-row{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.svc-row .n{font-family:var(--mono);font-size:.9rem;color:var(--red);padding-top:4px}
+.svc-row h4{margin:0 0 6px;font-family:var(--display);font-weight:600;font-size:1.3rem;letter-spacing:-.015em}
+.svc-row p{color:var(--slate);font-size:.98rem}
+.svc-note{margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 26px;background:var(--stone);border:1px solid var(--rule);border-radius:6px}
+.svc-note p{color:var(--ink)}
 
-/* Why / process */
-.why{background:var(--navy);color:var(--on-dark)}
-.why h2,.why h3{color:#fff}
-.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-.why .kicker{color:var(--amber)}
-.why .section-head p{color:var(--on-dark-muted)}
-.trust-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
-.trust-list li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:14px 16px}
-.trust-list svg{width:22px;height:22px;flex:none;color:var(--amber);margin-top:3px}
-.trust-list strong{display:block;color:#fff}
-.trust-list span{color:var(--on-dark-muted);font-size:.95rem}
-.steps{list-style:none;counter-reset:step;padding:0;margin:0;display:grid;gap:18px}
-.steps li{counter-increment:step;display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;background:var(--navy-soft);border-radius:14px;padding:22px;border-left:4px solid var(--amber)}
-.steps li::before{content:counter(step,decimal-leading-zero);font-family:var(--font-head);font-weight:700;font-size:2.4rem;line-height:1;color:var(--amber)}
-.steps h3{font-size:1.35rem;margin-bottom:4px}
-.steps p{margin:0;color:var(--on-dark-muted)}
-.process-title{font-size:1.6rem;margin-bottom:18px;color:#fff}
-
-/* Reviews */
-.reviews{background:var(--bg)}
-.review-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:44px;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;box-shadow:0 10px 30px rgba(16,36,56,.06)}
-.score{text-align:center;padding:26px 34px;background:var(--navy);border-radius:14px;color:#fff;min-width:210px}
-.score .num{font-family:var(--font-head);font-size:4.6rem;font-weight:700;line-height:1;color:var(--amber)}
-.score .stars{display:block;font-size:1.3rem;margin:6px 0}
-.score .count{color:var(--on-dark);font-size:.95rem}
-.review-copy h2{margin-bottom:10px}
-.review-copy p{color:var(--muted);max-width:560px}
-.review-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.btn-fb{background:#1565D8;color:#fff;border-color:#1565D8}
-.btn-fb:hover{background:#0F4FB0;border-color:#0F4FB0}
+/* Reviews band */
+.reviews{padding:80px 0;background:var(--stone);border-bottom:1px solid var(--rule)}
+.rev-row{display:grid;grid-template-columns:auto 1fr auto;gap:48px;align-items:center}
+.rev-score{display:flex;align-items:baseline;gap:14px;padding-right:48px;border-right:1px solid var(--rule-strong)}
+.rev-score .big{font-family:var(--display);font-weight:700;font-size:6rem;line-height:.85;letter-spacing:-.06em}
+.rev-score .st{display:block}
+.rev-score .stars{color:var(--red);letter-spacing:3px;font-size:1.1rem}
+.rev-score .mono{display:block;color:var(--slate);margin-top:6px}
+.rev-copy h2{font-size:clamp(1.7rem,2.6vw,2.3rem);margin-bottom:10px}
+.rev-copy p{color:var(--slate);max-width:460px}
+.rev-actions{display:flex;flex-direction:column;gap:10px;min-width:220px}
 
 /* Contact */
-.contact{background:var(--surface);border-top:1px solid var(--line)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-.info-list{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:16px}
-.info-list li{display:flex;gap:14px;align-items:flex-start}
-.info-list .ic{width:42px;height:42px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--rust);display:flex;align-items:center;justify-content:center;flex:none}
-.info-list .ic svg{width:20px;height:20px}
-.info-list .lbl{display:block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.info-list a,.info-list .val{font-weight:600;color:var(--navy);text-decoration:none;font-size:1.05rem;overflow-wrap:anywhere}
-.info-list a:hover{color:var(--rust);text-decoration:underline}
-table.hours{width:100%;border-collapse:collapse;font-size:.96rem;margin:0 0 26px;background:var(--bg);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
-table.hours caption{text-align:left;font-family:var(--font-head);font-size:1.35rem;font-weight:700;text-transform:uppercase;color:var(--navy);padding:0 0 10px;background:var(--surface)}
-table.hours th,table.hours td{padding:10px 16px;text-align:left;border-bottom:1px solid var(--line);font-weight:500}
-table.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.contact{padding:96px 0;border-bottom:1px solid var(--rule)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:56px;align-items:start}
+.panel{background:var(--white);border:1px solid var(--rule);border-radius:6px}
+.visit{padding:34px}
+.visit h3,.form-panel h3{font-size:1.6rem;letter-spacing:-.025em;margin-bottom:6px}
+.visit .sub,.form-panel .sub{color:var(--slate);font-size:.96rem;margin-bottom:26px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:14px 18px;padding:20px 0;border-top:1px solid var(--rule)}
+.kv dt,.kv .k{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);padding-top:4px}
+.kv dd{margin:0;font-weight:600;font-size:1.05rem;overflow-wrap:anywhere}
+.kv a{text-decoration:none;border-bottom:1px solid var(--rule-strong)}
+.kv a:hover{color:var(--red);border-color:var(--red)}
+table.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+table.hours th,table.hours td{text-align:left;padding:9px 0;border-bottom:1px solid var(--rule);font-weight:500}
+table.hours td{text-align:right;font-family:var(--mono);font-size:.88rem}
 table.hours tr:last-child th,table.hours tr:last-child td{border-bottom:0}
-table.hours tr.closed td:last-child{color:var(--muted)}
-table.hours tr.today th,table.hours tr.today td{background:#FDECCB;color:var(--navy-deep);font-weight:700}
-.today-badge{display:none;margin-left:8px;background:var(--rust);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;vertical-align:middle}
+table.hours tr.closed td{color:var(--slate)}
+table.hours tr.today th,table.hours tr.today td{background:#FBEAEA;color:var(--ink);font-weight:600}
+table.hours tr.today th{padding-left:10px}
+table.hours tr.today td{padding-right:10px}
+.today-badge{display:none;margin-left:10px;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:2px 7px;border-radius:3px;vertical-align:middle}
 tr.today .today-badge{display:inline-block}
-.map-panel{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
-.map-panel svg{width:100%;height:auto}
-.map-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;background:var(--surface);border-top:1px solid var(--line);flex-wrap:wrap}
-.map-foot span{font-weight:600;color:var(--navy)}
-.form-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:32px}
-.form-card h3{font-size:1.7rem}
-.form-card>p{color:var(--muted);font-size:.96rem}
-.field{margin-bottom:16px}
-.field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px;color:var(--navy)}
-.field .opt{font-weight:400;color:var(--muted)}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid #B8C3CE;border-radius:8px;background:#fff;color:var(--text)}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--navy);outline:3px solid rgba(245,165,36,.55);outline-offset:0}
-.field textarea{min-height:120px;resize:vertical}
-.field .err{display:none;color:#991B1B;font-size:.85rem;font-weight:600;margin-top:5px}
-.field.invalid input,.field.invalid textarea{border-color:#B91C1C;background:#FFF7F7}
+.maps-card{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 24px;background:var(--ink);color:#fff;border-radius:6px;flex-wrap:wrap}
+.maps-card .label{color:#C9C6BF;display:block;margin-bottom:6px}
+.maps-card strong{font-family:var(--display);font-size:1.15rem;font-weight:600;letter-spacing:-.01em;display:block}
+.maps-card .coords{font-family:var(--mono);font-size:.76rem;color:#C9C6BF;letter-spacing:.06em;margin-top:4px;display:block}
+.form-panel{padding:34px}
+.field{margin-bottom:18px}
+.field label{display:block;font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:8px}
+.field label .opt{color:var(--slate)}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--rule-strong);border-radius:4px;padding:12px 14px}
+.field select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(200,30,30,.18);background-color:#fff}
+.field textarea{min-height:130px;resize:vertical}
+.field .err{display:none;color:#991B1B;font-size:.85rem;font-weight:600;margin-top:6px}
+.field.invalid input,.field.invalid textarea{border-color:#B91C1C;background:#FFF6F6}
 .field.invalid .err{display:block}
-.row-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.form-card .btn{width:100%;margin-top:4px;font-size:1.02rem;padding:15px}
-.form-status{display:none;margin-top:16px;padding:12px 14px;border-radius:8px;font-size:.94rem;font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-panel .btn{width:100%;padding:15px;margin-top:4px}
+.form-foot{margin-top:12px;text-align:center;color:var(--slate);font-size:.88rem}
+.form-foot a{color:var(--red);font-weight:600}
+.form-status{display:none;margin-top:16px;padding:12px 14px;border-radius:4px;font-size:.93rem;border:1px solid}
 .form-status.show{display:block}
-.form-status.ok{background:#DCFCE7;color:#14532D;border:1px solid #86EFAC}
-.form-status.bad{background:#FEE2E2;color:#7F1D1D;border:1px solid #FCA5A5}
+.form-status.ok{background:var(--green-bg);border-color:#BFE0C8;color:#14532D}
+.form-status.bad{background:#FBEAEA;border-color:#F0CACA;color:#7F1D1D}
 .form-status a{color:inherit;font-weight:700}
-.req-note{font-size:.82rem;color:var(--muted);margin:10px 0 0;text-align:center}
-
-/* CTA strip */
-.cta-strip{background:var(--amber);color:var(--navy-deep);padding-block:44px}
-.cta-strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.cta-strip h2{color:var(--navy-deep);margin:0 0 4px}
-.cta-strip p{margin:0;color:#1F2E3D;font-weight:500}
-.cta-strip .btn{background:var(--navy);color:#fff;border-color:var(--navy)}
-.cta-strip .btn:hover{background:var(--navy-deep)}
 
 /* Footer */
-footer{background:var(--navy-deep);color:var(--on-dark-muted);padding-block:52px 26px;font-size:.95rem}
-.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px}
-footer h3{color:#fff;font-size:1.2rem;margin-bottom:12px}
-footer a{color:var(--on-dark);text-decoration:none}
-footer a:hover{color:var(--amber);text-decoration:underline}
-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
-.foot-brand svg{width:44px;height:44px}
-.foot-brand span{font-family:var(--font-head);font-size:1.5rem;font-weight:700;text-transform:uppercase;color:#fff;letter-spacing:.03em}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.86rem}
-.preview-note{color:#9FB0C0}
+footer{background:var(--paper);padding:34px 0}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:.9rem;color:var(--slate)}
+.foot .wordmark{margin-right:0;font-size:1rem}
+.foot .sep{width:1px;height:16px;background:var(--rule-strong)}
+.foot a{text-decoration:none;color:var(--ink)}
+.foot a:hover{color:var(--red)}
+.foot .mono{font-size:.74rem}
+.foot .end{margin-left:auto}
 
-/* Responsive */
-@media (max-width:1080px){
-  .hero .wrap{grid-template-columns:1fr 1fr;gap:32px}
-  .hero-actions{flex-wrap:wrap}
+@media (max-width:1040px){
+  .hero .wrap{grid-template-columns:1fr;gap:48px}
+  .hero-left{max-width:680px}
+  .rev-row{grid-template-columns:auto 1fr;gap:36px}
+  .rev-actions{grid-column:2;flex-direction:row;flex-wrap:wrap}
 }
-@media (max-width:920px){
-  .menu-toggle{display:inline-flex}
-  .header-call{display:none}
-  .nav{position:absolute;left:0;right:0;top:100%;background:var(--navy);flex-direction:column;align-items:stretch;padding:10px 20px 20px;border-bottom:3px solid var(--amber);display:none;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+@media (max-width:860px){
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--rule);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 22px;box-shadow:0 16px 30px rgba(22,22,24,.06)}
   .nav.open{display:flex}
-  .nav a{padding:14px 8px;border-bottom:1px solid rgba(255,255,255,.08);font-size:1.05rem}
-  .nav .btn{margin-top:14px;padding:14px;border-bottom:2px solid var(--amber)}
-  .hero .wrap{grid-template-columns:1fr;padding-block:52px 60px}
-  .hero-visual{max-width:520px}
-  .grid-3{grid-template-columns:repeat(2,1fr)}
-  .why-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
-  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav a:not(.btn){padding:15px 0;border-bottom:1px solid var(--rule);font-size:1.05rem}
+  .nav .btn{margin-top:18px;padding:14px}
+  .sec-head{grid-template-columns:1fr;gap:18px}
+  .sec-head p{justify-self:start}
+  .tracks{grid-template-columns:1fr;gap:56px}
+  .contact-grid{grid-template-columns:1fr;gap:28px}
+  .rev-row{grid-template-columns:1fr;gap:26px}
+  .rev-score{border-right:0;padding-right:0;border-bottom:1px solid var(--rule-strong);padding-bottom:24px}
+  .rev-actions{grid-column:auto}
 }
 @media (max-width:600px){
-  .wrap{width:calc(100% - 32px)}
-  section{padding-block:56px}
-  .topbar{font-size:.8rem}
-  .topbar .wrap{justify-content:center;text-align:center}
-  .brand-name{font-size:1.3rem}
-  .brand svg{width:40px;height:40px}
-  .grid-3{grid-template-columns:1fr}
-  .hero-actions{flex-direction:column;align-items:stretch}
-  .hero-actions .btn{width:100%}
-  .review-card{grid-template-columns:1fr;padding:24px;gap:24px}
-  .review-actions .btn{width:100%}
-  .form-card{padding:22px 18px}
-  .row-2{grid-template-columns:1fr;gap:0}
-  .steps li{grid-template-columns:48px 1fr;padding:18px}
-  .foot-grid{grid-template-columns:1fr}
-  .hours-card{margin:-18px 10px 0}
+  .wrap{width:calc(100% - 36px)}
+  .hdr .wrap{height:62px;gap:12px}
+  .wordmark small{display:none}
+  .hero{padding:48px 0 60px}
+  .services,.contact{padding:64px 0}
+  .reviews{padding:56px 0}
+  .bento{grid-template-columns:1fr}
+  .tile-rating{grid-row:auto}
+  .hero-cta .btn{width:100%}
+  .svc-row{grid-template-columns:40px 1fr;gap:12px}
+  .two{grid-template-columns:1fr;gap:0}
+  .visit,.form-panel{padding:24px 20px}
+  .kv{grid-template-columns:1fr;gap:4px}
+  .rev-score .big{font-size:4.6rem}
+  .rev-actions .btn{width:100%}
+  .foot{flex-direction:column;align-items:flex-start;gap:10px}
+  .foot .sep{display:none}
+  .foot .end{margin-left:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -262,307 +232,178 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="topbar">
+<header class="hdr">
   <div class="wrap">
-    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>S5565 US-14, Viroqua, WI 54665</span>
-    <span class="hrs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon–Fri 9:00 AM – 5:00 PM · Sat–Sun Closed</span>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Pro-Mechanical Services home">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3550"/><stop offset="1" stop-color="#0B1A29"/></linearGradient></defs>
-        <path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="url(#lg)" stroke="#F5A524" stroke-width="3" stroke-linejoin="round"/>
-        <g fill="none" stroke="#F5A524" stroke-width="4.2" stroke-linecap="round">
-          <circle cx="27" cy="37" r="7"/>
-          <path d="M31.5 32.5 44 20"/>
-          <path d="M40 16.5c2.8-2.8 7-2.6 9.2-.6l-4.3 2.2.2 3.9 3.9.2 2.2-4.3c2 2.2 2.2 6.4-.6 9.2-2.4 2.4-6 2.7-8.7 1.1"/>
-          <path d="M22.5 41.5 16 48"/>
-        </g>
-        <circle cx="27" cy="37" r="2.4" fill="#F4F6F8"/>
-      </svg>
-      <span class="brand-name">Pro-Mechanical<span class="brand-sub">Services · Viroqua, WI</span></span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-      <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <a class="wordmark" href="#top" aria-label="Pro-Mechanical Services home">PRO-MECHANICAL<span class="dot" aria-hidden="true"></span><small>SERVICES · VIROQUA</small></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
-    <nav class="nav" id="primary-nav" aria-label="Primary">
+    <nav class="nav" id="nav" aria-label="Primary">
       <a href="#services">Services</a>
-      <a href="#process">How It Works</a>
+      <a href="#visit">Hours &amp; Location</a>
       <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-amber header-call" href="tel:6086327388"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(608) 632-7388</a>
+      <a class="btn btn-red" href="tel:6086327388">Call <span class="ph">(608) 632-7388</span></a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 <span id="top"></span>
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero" aria-labelledby="hero-h">
   <div class="wrap">
-    <div class="hero-copy">
-      <span class="eyebrow">Auto Repair · Small Engine · Viroqua, WI</span>
-      <h1 id="hero-title">Dependable <em>Auto &amp; Small Engine</em> Repair in Viroqua</h1>
-      <p class="lead">Pro-Mechanical Services is a local mechanical shop on US-14, helping drivers and homeowners around Viroqua keep their vehicles, lawn &amp; garden equipment, and small engines running.</p>
-      <a class="rating-badge" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 ★ (8 Google Reviews)</span></a>
-      <div class="hero-actions">
-        <a class="btn btn-amber" href="tel:6086327388"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (608) 632-7388</a>
-        <a class="btn btn-outline-light" href="#contact">Request Service</a>
-        <a class="btn btn-outline-light" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>Get Directions</a>
+    <div class="hero-left">
+      <div class="eyebrow mono">Viroqua, WI · US-14</div>
+      <h1 id="hero-h">Auto &amp; small engine repair, <span>done straight.</span></h1>
+      <p class="sub">A local mechanical shop on US-14 for vehicles, lawn &amp; garden equipment, and small engines.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="tel:6086327388">Call <span class="ph">(608) 632-7388</span></a>
+        <a class="btn btn-ink" href="#visit">Request Service</a>
       </div>
-      <p class="hero-note">Open Monday–Friday, 9:00 AM – 5:00 PM · S5565 US-14, Viroqua</p>
-    </div>
-    <div class="hero-visual">
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 440 330" role="img" aria-label="Illustration of a car on a lift with a wrench and gear">
-          <defs>
-            <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE3EA"/><stop offset="1" stop-color="#9FB0C0"/></linearGradient>
-            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6E93B5"/><stop offset="1" stop-color="#2C4A66"/></linearGradient>
-          </defs>
-          <!-- gear -->
-          <g transform="translate(352 62)" fill="none" stroke="#F5A524" stroke-width="6" opacity=".9">
-            <circle r="26"/>
-            <g stroke-width="9"><path d="M0-30v-10M0 30v10M-30 0h-10M30 0h10M-21-21l-7-7M21 21l7 7M21-21l7-7M-21 21l-7 7"/></g>
-            <circle r="9" stroke="#E6ECF2" stroke-width="4"/>
-          </g>
-          <!-- lift posts -->
-          <g fill="#0B1A29" stroke="#3B5A78" stroke-width="2">
-            <rect x="52" y="70" width="16" height="230" rx="3"/>
-            <rect x="372" y="70" width="16" height="230" rx="3"/>
-          </g>
-          <g stroke="#F5A524" stroke-width="3" opacity=".8"><path d="M60 84v200M380 84v200" stroke-dasharray="6 8"/></g>
-          <!-- lift arms -->
-          <g fill="#F5A524">
-            <rect x="66" y="206" width="90" height="9" rx="3"/>
-            <rect x="284" y="206" width="90" height="9" rx="3"/>
-          </g>
-          <!-- car -->
-          <g>
-            <path d="M96 196c0-16 8-26 24-30l30-6c14-20 34-32 62-32h34c26 0 46 12 62 32l34 8c16 4 24 14 24 28v12c0 8-6 14-14 14H110c-8 0-14-6-14-14z" fill="url(#body)"/>
-            <path d="M162 160c12-16 28-24 50-24h32c22 0 38 8 50 24z" fill="url(#glass)"/>
-            <path d="M227 138v22" stroke="#DCE3EA" stroke-width="4"/>
-            <path d="M110 182h44M330 182h-34" stroke="#F5A524" stroke-width="6" stroke-linecap="round"/>
-            <path d="M96 204h270" stroke="#6B7F93" stroke-width="3"/>
-            <!-- wheels -->
-            <g>
-              <circle cx="156" cy="214" r="30" fill="#0B1A29" stroke="#2C4A66" stroke-width="3"/>
-              <circle cx="156" cy="214" r="15" fill="#C7D2DE"/>
-              <circle cx="156" cy="214" r="5" fill="#102438"/>
-              <circle cx="300" cy="214" r="30" fill="#0B1A29" stroke="#2C4A66" stroke-width="3"/>
-              <circle cx="300" cy="214" r="15" fill="#C7D2DE"/>
-              <circle cx="300" cy="214" r="5" fill="#102438"/>
-            </g>
-          </g>
-          <!-- floor -->
-          <rect x="30" y="298" width="380" height="6" rx="3" fill="#2C4A66"/>
-          <!-- wrench -->
-          <g transform="translate(196 282) rotate(-6)">
-            <rect x="0" y="-5" width="70" height="10" rx="5" fill="#F5A524"/>
-            <circle cx="76" cy="0" r="13" fill="#F5A524"/>
-            <circle cx="76" cy="0" r="6" fill="#1B3550"/>
-            <rect x="76" y="-16" width="16" height="12" fill="#1B3550"/>
-            <circle cx="-6" cy="0" r="12" fill="#F5A524"/>
-            <circle cx="-6" cy="0" r="5" fill="#1B3550"/>
-          </g>
-          <!-- small engine / mower hint -->
-          <g transform="translate(318 262)">
-            <rect x="0" y="8" width="58" height="18" rx="5" fill="#9FB0C0"/>
-            <rect x="14" y="-4" width="26" height="14" rx="3" fill="#F5A524"/>
-            <rect x="50" y="-14" width="5" height="26" rx="2" fill="#C7D2DE" transform="rotate(20 52 0)"/>
-            <circle cx="10" cy="28" r="8" fill="#0B1A29" stroke="#C7D2DE" stroke-width="2"/>
-            <circle cx="48" cy="28" r="8" fill="#0B1A29" stroke="#C7D2DE" stroke-width="2"/>
-          </g>
-        </svg>
-      </div>
-      <div class="hours-card">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Shop Hours</h3>
-        <dl>
-          <dt>Monday – Friday</dt><dd>9:00 AM – 5:00 PM</dd>
-          <dt>Saturday – Sunday</dt><dd class="closed">Closed</dd>
-        </dl>
+      <div class="hero-meta mono">
+        <span>Mon–Fri 9:00 AM–5:00 PM</span>
+        <a href="mailto:hfortney437@gmail.com">hfortney437@gmail.com</a>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="services" id="services" aria-labelledby="services-title">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">What We Work On</span>
-      <h2 id="services-title">Auto Repair &amp; Small Engine Services</h2>
-      <p>From everyday car maintenance to lawn and garden equipment, bring your vehicle or equipment to our shop on US-14. Not sure what's wrong? Give us a call and tell us what's going on.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card">
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
-        <span class="svc-group">Automotive</span>
-        <h3>General Auto Repair</h3>
-        <p>Mechanical repairs for cars and light trucks, from everyday problems to the repairs that keep you safely on the road.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7 6 10.5A6 6 0 0 1 6 13.5C6 10 9 7 12 3z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
-        <span class="svc-group">Automotive</span>
-        <h3>Oil Changes &amp; Routine Maintenance</h3>
-        <p>Regular upkeep like oil changes and routine maintenance checks that help your vehicle run reliably between bigger repairs.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></div>
-        <span class="svc-group">Automotive</span>
-        <h3>Brake &amp; Suspension Service</h3>
-        <p>Inspection and repair of brakes, shocks, struts, and suspension parts that affect stopping, steering, and ride comfort.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M8 11h2l1.5-3 2 6 1.5-3h2"/></svg></div>
-        <span class="svc-group">Automotive</span>
-        <h3>Diagnostics &amp; Troubleshooting</h3>
-        <p>Strange noise, warning light, or something that just doesn't feel right? We'll look into the problem and explain what we find.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h11l2-5h3l2 5"/><path d="M14 10V6h3"/><circle cx="7" cy="18" r="2.5"/><circle cx="17.5" cy="18" r="2.5"/><path d="M3 15v3h1.5M20 18h1v-3"/></svg></div>
-        <span class="svc-group">Lawn &amp; Garden</span>
-        <h3>Lawn &amp; Garden Equipment Repair</h3>
-        <p>Repair service for lawn mowers and other lawn and garden equipment, so you can get back to the yard work.</p>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>
-        <span class="svc-group">Small Engine</span>
-        <h3>Small Engine Repair</h3>
-        <p>Mechanical repair for small engines on outdoor power equipment. Call to describe your equipment and the issue before you bring it in.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="why" id="process" aria-labelledby="why-title">
-  <div class="wrap why-grid">
-    <div>
-      <div class="section-head" style="margin-bottom:0">
-        <span class="kicker">Local &amp; Straightforward</span>
-        <h2 id="why-title">Why Local Drivers &amp; Homeowners Trust Us</h2>
-        <p>Pro-Mechanical Services has earned a 5.0-star rating across 8 Google reviews. Here's what makes it easy to work with a local shop on US-14.</p>
-      </div>
-      <ul class="trust-list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>One shop for vehicles and equipment</strong><span>Auto repair plus lawn &amp; garden and small engine repair, all in one local place.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>5.0 stars on Google</strong><span>A perfect rating across 8 Google reviews from customers.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Easy to reach</strong><span>Call (608) 632-7388 or email hfortney437@gmail.com during weekday shop hours.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Conveniently located on US-14</strong><span>Find us at S5565 US-14 in Viroqua, WI.</span></div></li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="process-title">How It Works</h3>
-      <ol class="steps">
-        <li><div><h3>Call or Drop By on US-14</h3><p>Call (608) 632-7388 to describe the problem, or stop by the shop at S5565 US-14 during weekday hours.</p></div></li>
-        <li><div><h3>Honest Diagnosis &amp; Repair</h3><p>We look over your vehicle or equipment, explain what we find, and complete the needed repair.</p></div></li>
-        <li><div><h3>Ready to Run</h3><p>Pick up your vehicle or equipment and get back on the road or back to work.</p></div></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section class="reviews" id="reviews" aria-labelledby="reviews-title">
-  <div class="wrap">
-    <div class="review-card">
-      <div class="score" aria-label="5.0 stars out of 5 from 8 Google reviews">
-        <span class="num">5.0</span>
-        <span class="stars" aria-hidden="true">★★★★★</span>
-        <span class="count">8 Google reviews</span>
-      </div>
-      <div class="review-copy">
-        <span class="kicker">Google Reviews</span>
-        <h2 id="reviews-title">Rated 5.0 Stars on Google</h2>
-        <p>Pro-Mechanical Services is rated 5.0 stars across 8 Google reviews. Read what customers have shared, or follow along on Facebook.</p>
-        <div class="review-actions">
-          <a class="btn btn-rust" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">Read Reviews on Google</a>
-          <a class="btn btn-fb" href="https://www.facebook.com/people/Pro-mechanical-services/100057117587627/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.3H7.4V14h2.8v8h3.3z"/></svg>Visit Us on Facebook</a>
+    <div class="bento" aria-label="Shop information">
+      <div class="tile tile-rating">
+        <span class="label">Google Rating</span>
+        <div>
+          <div class="big-num">5.0</div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="cnt">8 Google Reviews</div>
         </div>
+        <a href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">View on Google Maps <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="tile">
+        <span class="label">Shop Hours</span>
+        <div class="hours-lines">
+          <div><span>Mon–Fri</span><span>9:00 AM–5:00 PM</span></div>
+          <div class="muted"><span>Sat–Sun</span><span>Closed</span></div>
+        </div>
+        <span class="status" id="open-status" hidden></span>
+      </div>
+      <div class="tile">
+        <span class="label">Two Specialties</span>
+        <ul class="spec-list">
+          <li>Vehicles &amp; Auto</li>
+          <li>Lawn, Garden &amp; Small Engine</li>
+        </ul>
+      </div>
+      <div class="tile tile-loc">
+        <span class="label">Location</span>
+        <address>S5565 US-14,<br>Viroqua, WI 54665</address>
+        <a class="dir" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">Directions <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact" aria-labelledby="contact-title">
+<section class="services" id="services" aria-labelledby="svc-h">
   <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">Contact &amp; Location</span>
-      <h2 id="contact-title">Get In Touch</h2>
-      <p>Call, email, or send a service request below. Let us know whether it's a vehicle or a piece of equipment and what's going on.</p>
+    <div class="sec-head">
+      <div>
+        <span class="label">Services</span>
+        <h2 id="svc-h">Two sides of the shop.</h2>
+      </div>
+      <p>Whether it's the vehicle in your driveway or the equipment in your shed, tell us what's going on and we'll take a look.</p>
+    </div>
+    <div class="tracks">
+      <div class="track">
+        <div class="track-head">
+          <h3>Auto Repair &amp; Maintenance</h3>
+          <span class="mono">Track A</span>
+        </div>
+        <div class="svc-row"><span class="n">01</span><div><h4>General Auto Repair</h4><p>Everyday mechanical repairs for cars and light trucks.</p></div></div>
+        <div class="svc-row"><span class="n">02</span><div><h4>Oil Changes &amp; Routine Service</h4><p>Regular oil changes and routine upkeep to keep your vehicle running well.</p></div></div>
+        <div class="svc-row"><span class="n">03</span><div><h4>Brakes &amp; Suspension</h4><p>Inspection and repair of brakes, shocks, struts, and suspension parts.</p></div></div>
+        <div class="svc-row"><span class="n">04</span><div><h4>Diagnostics &amp; Troubleshooting</h4><p>Warning lights, odd noises, or something that feels off. We find the cause and explain it.</p></div></div>
+      </div>
+      <div class="track">
+        <div class="track-head">
+          <h3>Lawn, Garden &amp; Small Engine</h3>
+          <span class="mono">Track B</span>
+        </div>
+        <div class="svc-row"><span class="n">01</span><div><h4>Mower &amp; Lawn Equipment Repair</h4><p>Repair service for mowers and other lawn and garden equipment.</p></div></div>
+        <div class="svc-row"><span class="n">02</span><div><h4>Small Engine Diagnostics &amp; Tune-Ups</h4><p>Finding and fixing the problems that keep small engines from running right.</p></div></div>
+        <div class="svc-row"><span class="n">03</span><div><h4>Seasonal Equipment Prep</h4><p>Getting outdoor equipment ready for the season ahead, or checked over at the end of one.</p></div></div>
+        <div class="svc-row"><span class="n">04</span><div><h4>General Mechanical Work</h4><p>General mechanical repairs on small-engine equipment. Call to describe what you have.</p></div></div>
+      </div>
+    </div>
+    <div class="svc-note">
+      <p>Not sure which service you need? Call and describe the problem.</p>
+      <a class="btn btn-ink" href="tel:6086327388">Call <span class="ph">(608) 632-7388</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap rev-row">
+    <div class="rev-score" aria-label="5.0 stars out of 5 from 8 Google reviews">
+      <span class="big">5.0</span>
+      <span class="st"><span class="stars" aria-hidden="true">★★★★★</span><span class="mono">8 Google Reviews</span></span>
+    </div>
+    <div class="rev-copy">
+      <h2 id="rev-h">Rated 5.0 stars across 8 Google reviews.</h2>
+      <p>See what customers have shared on Google, or follow Pro-Mechanical Services on Facebook.</p>
+    </div>
+    <div class="rev-actions">
+      <a class="btn btn-red" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">Read Reviews on Google <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-ink" href="https://www.facebook.com/people/Pro-mechanical-services/100057117587627/" target="_blank" rel="noopener">Visit on Facebook <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="label">Hours &amp; Location</span>
+        <h2 id="visit-h">Visit the shop or send a request.</h2>
+      </div>
+      <p>Call, email, or use the form. Let us know whether it's a vehicle or a piece of equipment and what's going on.</p>
     </div>
     <div class="contact-grid">
       <div>
-        <ul class="info-list">
-          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><span class="lbl">Address</span><a class="val" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">S5565 US-14, Viroqua, WI 54665</a></div></li>
-          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><span class="lbl">Phone</span><a href="tel:6086327388">(608) 632-7388</a></div></li>
-          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><span class="lbl">Email</span><a href="mailto:hfortney437@gmail.com">hfortney437@gmail.com</a></div></li>
-        </ul>
-
-        <table class="hours">
-          <caption>Shop Hours</caption>
-          <tbody>
-            <tr data-day="1"><th scope="row">Monday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
-            <tr data-day="2"><th scope="row">Tuesday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
-            <tr data-day="3"><th scope="row">Wednesday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
-            <tr data-day="4"><th scope="row">Thursday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
-            <tr data-day="5"><th scope="row">Friday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
-            <tr data-day="6" class="closed"><th scope="row">Saturday<span class="today-badge">Today</span></th><td>Closed</td></tr>
-            <tr data-day="0" class="closed"><th scope="row">Sunday<span class="today-badge">Today</span></th><td>Closed</td></tr>
-          </tbody>
-        </table>
-
-        <div class="map-panel">
-          <svg viewBox="0 0 560 300" role="img" aria-label="Illustrated map showing Pro-Mechanical Services on US-14 near Viroqua">
-            <rect width="560" height="300" fill="#E8EDF1"/>
-            <g fill="#DCE6DC">
-              <path d="M0 0h150c-10 40-40 60-70 80S20 120 0 130z"/>
-              <path d="M400 300c20-50 60-60 100-70s40-30 60-40v110z"/>
-              <ellipse cx="470" cy="60" rx="70" ry="40"/>
-            </g>
-            <g fill="#D3E0EA"><path d="M0 250c60-10 90 10 140 0s70-20 120-10-40 60-120 60H0z"/></g>
-            <!-- side roads -->
-            <g stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round">
-              <path d="M0 90 200 120"/>
-              <path d="M330 0l20 110"/>
-              <path d="M300 190l-40 110"/>
-              <path d="M360 170l200-30"/>
-            </g>
-            <!-- US-14 -->
-            <path d="M-10 300C80 250 150 230 230 190S380 110 570 40" stroke="#102438" stroke-width="22" fill="none" stroke-linecap="round"/>
-            <path d="M-10 300C80 250 150 230 230 190S380 110 570 40" stroke="#F5A524" stroke-width="2.5" stroke-dasharray="14 12" fill="none"/>
-            <g transform="translate(120 252) rotate(-24)">
-              <rect x="-26" y="-13" width="52" height="26" rx="5" fill="#FFFFFF" stroke="#102438" stroke-width="2"/>
-              <text x="0" y="5" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#102438">US-14</text>
-            </g>
-            <!-- Viroqua label -->
-            <g transform="translate(440 150)">
-              <circle r="6" fill="#2C4A66"/>
-              <text x="12" y="5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#2C4A66">Viroqua</text>
-            </g>
-            <!-- pin -->
-            <g transform="translate(300 158)">
-              <ellipse cx="0" cy="4" rx="14" ry="5" fill="rgba(16,36,56,.25)"/>
-              <path d="M0 0c-6-10-20-22-20-36a20 20 0 0 1 40 0C20-22 6-10 0 0z" fill="#9A4B0A" stroke="#FFFFFF" stroke-width="3"/>
-              <circle cx="0" cy="-36" r="8" fill="#F5A524"/>
-            </g>
-            <g transform="translate(300 92)">
-              <rect x="-112" y="-30" width="224" height="34" rx="8" fill="#102438"/>
-              <text x="0" y="-8" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Pro-Mechanical Services</text>
-              <path d="M-8 4 0 12 8 4z" fill="#102438"/>
-            </g>
-          </svg>
-          <div class="map-foot">
-            <span>S5565 US-14, Viroqua, WI 54665</span>
-            <a class="btn btn-outline-dark" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">Get Directions</a>
+        <div class="panel visit">
+          <h3>Visit &amp; Hours</h3>
+          <p class="sub">Pro-Mechanical Services · Viroqua, Wisconsin</p>
+          <dl class="kv">
+            <dt>Address</dt><dd><a href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">S5565 US-14, Viroqua, WI 54665</a></dd>
+            <dt>Phone</dt><dd><a href="tel:6086327388">(608) 632-7388</a></dd>
+            <dt>Email</dt><dd><a href="mailto:hfortney437@gmail.com">hfortney437@gmail.com</a></dd>
+          </dl>
+          <div style="border-top:1px solid var(--rule);padding-top:20px">
+            <table class="hours">
+              <caption class="label" style="text-align:left;caption-side:top;padding-bottom:8px">Hours</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Monday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
+                <tr data-day="2"><th scope="row">Tuesday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
+                <tr data-day="3"><th scope="row">Wednesday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
+                <tr data-day="4"><th scope="row">Thursday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
+                <tr data-day="5"><th scope="row">Friday<span class="today-badge">Today</span></th><td>9:00 AM – 5:00 PM</td></tr>
+                <tr data-day="6" class="closed"><th scope="row">Saturday<span class="today-badge">Today</span></th><td>Closed</td></tr>
+                <tr data-day="0" class="closed"><th scope="row">Sunday<span class="today-badge">Today</span></th><td>Closed</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
+        <div class="maps-card">
+          <div>
+            <span class="label">Find Us on US-14</span>
+            <strong>S5565 US-14, Viroqua, WI 54665</strong>
+            <span class="coords">43.5286° N, 90.8728° W</span>
+          </div>
+          <a class="btn btn-white" href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
-      <div class="form-card">
+      <div class="panel form-panel">
         <h3>Service Inquiry</h3>
-        <p>Fill out the form and it will open your email app with the details filled in, addressed to hfortney437@gmail.com. Fields marked * are required.</p>
+        <p class="sub">Sending opens your email app with the details filled in, addressed to hfortney437@gmail.com. Fields marked * are required.</p>
         <form id="service-form" novalidate>
-          <div class="row-2">
+          <div class="two">
             <div class="field">
               <label for="f-name">Name *</label>
               <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
@@ -579,17 +420,17 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
             <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
             <span class="err" id="e-email">Please enter a valid email address or leave this blank.</span>
           </div>
-          <div class="row-2">
+          <div class="two">
             <div class="field">
-              <label for="f-type">Type</label>
+              <label for="f-type">Equipment / Vehicle Type</label>
               <select id="f-type" name="type">
-                <option>Vehicle</option>
-                <option>Lawn &amp; garden equipment</option>
-                <option>Small engine / other equipment</option>
+                <option>Auto</option>
+                <option>Lawn &amp; Garden</option>
+                <option>Small Engine</option>
               </select>
             </div>
             <div class="field">
-              <label for="f-item">Vehicle or Equipment</label>
+              <label for="f-item">Make / Model <span class="opt">(optional)</span></label>
               <input id="f-item" name="item" type="text" placeholder="e.g. pickup or mower">
             </div>
           </div>
@@ -598,94 +439,69 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
             <textarea id="f-message" name="message" required aria-describedby="e-message" placeholder="Tell us what's going on."></textarea>
             <span class="err" id="e-message">Please describe the issue.</span>
           </div>
-          <button class="btn btn-rust" type="submit">Send Service Request</button>
-          <p class="req-note">Prefer to talk? Call <a href="tel:6086327388">(608) 632-7388</a>.</p>
+          <button class="btn btn-red" type="submit">Send Service Request</button>
+          <p class="form-foot">Prefer to talk? Call <a href="tel:6086327388">(608) 632-7388</a>.</p>
           <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
   </div>
 </section>
-
-<section class="cta-strip" aria-labelledby="cta-title">
-  <div class="wrap">
-    <div>
-      <h2 id="cta-title">Need a Repair? Give Us a Call.</h2>
-      <p>Monday–Friday, 9:00 AM – 5:00 PM · S5565 US-14, Viroqua, WI</p>
-    </div>
-    <a class="btn" href="tel:6086327388">Call (608) 632-7388</a>
-  </div>
-</section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <div class="foot-brand">
-          <svg viewBox="0 0 64 64" aria-hidden="true">
-            <path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="#1B3550" stroke="#F5A524" stroke-width="3" stroke-linejoin="round"/>
-            <g fill="none" stroke="#F5A524" stroke-width="4.2" stroke-linecap="round">
-              <circle cx="27" cy="37" r="7"/>
-              <path d="M31.5 32.5 44 20"/>
-              <path d="M40 16.5c2.8-2.8 7-2.6 9.2-.6l-4.3 2.2.2 3.9 3.9.2 2.2-4.3c2 2.2 2.2 6.4-.6 9.2-2.4 2.4-6 2.7-8.7 1.1"/>
-              <path d="M22.5 41.5 16 48"/>
-            </g>
-            <circle cx="27" cy="37" r="2.4" fill="#F4F6F8"/>
-          </svg>
-          <span>Pro-Mechanical Services</span>
-        </div>
-        <p>Local auto repair, lawn &amp; garden equipment, and small engine repair on US-14 in Viroqua, Wisconsin.</p>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul>
-          <li>S5565 US-14<br>Viroqua, WI 54665</li>
-          <li><a href="tel:6086327388">(608) 632-7388</a></li>
-          <li><a href="mailto:hfortney437@gmail.com">hfortney437@gmail.com</a></li>
-          <li><a href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">View on Google Maps</a></li>
-          <li><a href="https://www.facebook.com/people/Pro-mechanical-services/100057117587627/" target="_blank" rel="noopener">Facebook</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Hours</h3>
-        <ul>
-          <li>Monday – Friday: 9:00 AM – 5:00 PM</li>
-          <li>Saturday – Sunday: Closed</li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© <span id="year">2026</span> Pro-Mechanical Services</span>
-      <span class="preview-note">Website preview prepared for Pro-Mechanical Services</span>
-    </div>
+  <div class="wrap foot">
+    <span class="wordmark">PRO-MECHANICAL<span class="dot" aria-hidden="true"></span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span>S5565 US-14, Viroqua, WI 54665</span>
+    <a class="mono" href="tel:6086327388">(608) 632-7388</a>
+    <a href="mailto:hfortney437@gmail.com">hfortney437@gmail.com</a>
+    <span class="mono">Mon–Fri 9–5 · Sat–Sun Closed</span>
+    <a href="https://www.google.com/maps?cid=3160823702768092990" target="_blank" rel="noopener">Google Maps ↗</a>
+    <a href="https://www.facebook.com/people/Pro-mechanical-services/100057117587627/" target="_blank" rel="noopener">Facebook ↗</a>
+    <span class="end mono">© <span id="year">2026</span></span>
   </div>
 </footer>
 
 <script>
 (function(){
   // Mobile menu
-  var toggle = document.querySelector('.menu-toggle');
-  var nav = document.getElementById('primary-nav');
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('nav');
   function setMenu(open){
     nav.classList.toggle('open', open);
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   }
-  toggle.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  btn.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
   nav.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); toggle.focus(); } });
-  window.addEventListener('resize', function(){ if (window.innerWidth > 920) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); btn.focus(); } });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 860) setMenu(false); });
 
-  // Footer year
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
 
-  // Highlight today in hours table
-  var today = new Date().getDay();
-  var row = document.querySelector('table.hours tr[data-day="' + today + '"]');
+  // Today highlight
+  var now = new Date();
+  var day = now.getDay();
+  var row = document.querySelector('table.hours tr[data-day="' + day + '"]');
   if (row) { row.classList.add('today'); row.setAttribute('aria-current', 'date'); }
 
-  // Service form -> mailto
+  // Open / closed status (shop local time, America/Chicago)
+  try {
+    var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(now);
+    var get = function(t){ var p = parts.filter(function(x){ return x.type === t; })[0]; return p ? p.value : ''; };
+    var wd = get('weekday');
+    var hr = parseInt(get('hour'), 10) % 24;
+    var mins = hr * 60 + parseInt(get('minute'), 10);
+    var weekday = ['Mon','Tue','Wed','Thu','Fri'].indexOf(wd) !== -1;
+    var isOpen = weekday && mins >= 540 && mins < 1020;
+    var st = document.getElementById('open-status');
+    st.hidden = false;
+    st.className = 'status ' + (isOpen ? 'open' : 'closed');
+    st.textContent = isOpen ? 'Open now' : (weekday && mins < 540 ? 'Closed · Opens 9:00 AM' : 'Closed now');
+  } catch (e) {}
+
+  // Form
   var form = document.getElementById('service-form');
   var status = document.getElementById('form-status');
   function check(id, ok){
@@ -697,7 +513,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
   ['f-name','f-phone','f-email','f-message'].forEach(function(id){
     document.getElementById(id).addEventListener('input', function(){
       this.closest('.field').classList.remove('invalid');
-      this.setAttribute('aria-invalid','false');
+      this.setAttribute('aria-invalid', 'false');
     });
   });
   function esc(s){ return s.replace(/[<>&"]/g, function(c){ return {'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]; }); }
@@ -710,30 +526,21 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
     var item = form.item.value.trim();
     var message = form.message.value.trim();
     var digits = phone.replace(/\D/g, '');
-    var results = [
+    var ok = [
       check('f-name', name.length > 0),
       check('f-phone', digits.length >= 7 && digits.length <= 15),
       check('f-email', email === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)),
       check('f-message', message.length > 0)
     ];
-    if (results.indexOf(false) !== -1) {
+    if (ok.indexOf(false) !== -1) {
       status.className = 'form-status show bad';
       status.textContent = 'Please fix the highlighted fields and try again.';
       var first = form.querySelector('.field.invalid input, .field.invalid textarea');
       if (first) first.focus();
       return;
     }
-    var subject = 'Service Request – ' + name + (item ? ' (' + item + ')' : '');
-    var body = [
-      'Name: ' + name,
-      'Phone: ' + phone,
-      'Email: ' + (email || 'Not provided'),
-      'Type: ' + type,
-      'Vehicle or equipment: ' + (item || 'Not provided'),
-      '',
-      'Issue description:',
-      message
-    ].join('\n');
+    var subject = 'Service Request – ' + name + ' (' + type + ')';
+    var body = ['Name: ' + name, 'Phone: ' + phone, 'Email: ' + (email || 'Not provided'), 'Type: ' + type, 'Make / model: ' + (item || 'Not provided'), '', 'Issue description:', message].join('\n');
     var href = 'mailto:hfortney437@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     status.className = 'form-status show ok';
     status.innerHTML = 'Thanks, ' + esc(name) + '! Your email app should open with your request filled in. If it doesn\'t, email <a href="' + href + '">hfortney437@gmail.com</a> or call <a href="tel:6086327388">(608) 632-7388</a>.';

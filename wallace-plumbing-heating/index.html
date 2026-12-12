@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallace Plumbing &amp; Heating LLC | Plumber &amp; Heating in Viola, WI</title>
+<meta name="description" content="Wallace Plumbing &amp; Heating LLC, 317 E Wisconsin St, Viola, WI 54664. Plumbing and heating service. Call (608) 627-2900.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#FFFFFF;
+  --mist:#F2F6F7;
+  --strip:#EDF4F5;
+  --teal:#0F4C5C;
+  --teal-dark:#0A3642;
+  --copper:#B84D20;
+  --copper-dark:#0A3642;
+  --copper-light:#F09266;
+  --copper-text:#F7B393;
+  --ink:#152228;
+  --slate:#4A5D66;
+  --line:#D6E2E5;
+  --cool:#7FC4D1;
+  --head:"Outfit","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--head);margin:0;line-height:1.1;letter-spacing:-0.015em;color:var(--ink)}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--teal);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.on-dark :focus-visible,.hero-right :focus-visible,.site-footer :focus-visible{outline-color:var(--copper-text)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid var(--line)}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--head);font-weight:600;font-size:20px;color:var(--teal-dark);letter-spacing:-0.01em;white-space:nowrap}
+.brand-mark{display:inline-flex;gap:3px;align-items:flex-end}
+.brand-mark i{display:block;width:9px;border-radius:2px}
+.brand-mark i:first-child{height:24px;background:var(--teal)}
+.brand-mark i:last-child{height:16px;background:var(--copper)}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a.nav-link{text-decoration:none;font-weight:600;font-size:16px;color:var(--slate);padding:6px 0;border-bottom:2px solid transparent}
+.nav a.nav-link:hover{color:var(--teal);border-bottom-color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--body);font-weight:700;font-size:16px;line-height:1.2;padding:13px 22px;border-radius:10px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn-teal{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn-teal:hover{background:var(--teal-dark);border-color:var(--teal-dark)}
+.btn-outline{background:transparent;color:var(--teal);border-color:var(--teal)}
+.btn-outline:hover{background:var(--mist)}
+.btn-white{background:#fff;color:var(--teal);border-color:#fff}
+.btn-white:hover{background:var(--mist)}
+.btn-copper{background:var(--copper);color:#fff;border-color:var(--copper)}
+.btn-copper:hover{background:#9A3F18;border-color:#9A3F18}
+.menu-toggle{display:none;width:46px;height:46px;border-radius:10px;border:2px solid var(--teal);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--teal);border-radius:2px;transition:transform .2s,opacity .2s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:600px}
+.hero-left{background:var(--white);display:flex;align-items:center;justify-content:flex-end}
+.hero-left-inner{width:min(590px,100%);padding:80px 64px 80px 24px}
+.eyebrow{font-family:var(--head);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--copper);border-radius:2px;flex:none}
+.hero h1{font-size:clamp(40px,4.6vw,64px);font-weight:700;margin:22px 0 20px;color:var(--teal-dark)}
+.hero h1 em{font-style:normal;color:var(--teal);position:relative}
+.lead{font-size:19px;color:var(--slate);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-right{background:var(--teal);color:#fff;display:flex;align-items:center}
+.hero-right-inner{width:min(590px,100%);padding:64px 24px 64px 64px;display:flex;flex-direction:column;gap:18px}
+.cap{border-radius:16px;padding:26px 28px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;border:1px solid rgba(255,255,255,.16)}
+.cap-plumbing{background:#15596B;border-left:6px solid var(--cool)}
+.cap-heating{background:var(--teal-dark);border-left:6px solid var(--copper-light)}
+.cap-icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center}
+.cap-plumbing .cap-icon{background:rgba(127,196,209,.18);color:var(--cool)}
+.cap-heating .cap-icon{background:rgba(240,146,102,.18);color:var(--copper-light)}
+.cap h2{font-size:26px;font-weight:600;color:#fff;margin-bottom:6px}
+.cap p{color:#E8F1F3;font-size:16.5px}
+.cap .cap-tag{display:block;font-family:var(--head);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.cap-plumbing .cap-tag{color:#BDE5EC}
+.cap-heating .cap-tag{color:var(--copper-text)}
+.rating-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:20px;margin-top:6px;text-decoration:none;color:#fff}
+.rating-bar .rb-left{display:flex;align-items:center;gap:12px;font-family:var(--head);font-weight:600;font-size:19px}
+.stars{color:#F6C453;letter-spacing:2px;font-size:18px}
+.rating-bar .rb-link{font-weight:600;color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--copper-light)}
+.rating-bar:hover .rb-link{color:var(--copper-text)}
+
+/* Sections */
+section{scroll-margin-top:84px}
+.section{padding:92px 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:40px}
+.kicker{font-family:var(--head);font-weight:600;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.section h2{font-size:clamp(32px,3.4vw,44px);font-weight:700;color:var(--teal-dark)}
+.section-head p.sub{color:var(--slate);max-width:44ch;font-size:18px}
+
+/* Tabs */
+.tabs{display:inline-flex;gap:6px;padding:6px;background:var(--mist);border:1px solid var(--line);border-radius:999px}
+.tab{font-family:var(--body);font-weight:700;font-size:15.5px;padding:10px 20px;border-radius:999px;border:0;background:transparent;color:var(--slate);cursor:pointer}
+.tab:hover{color:var(--teal)}
+.tab[aria-selected="true"]{background:var(--teal);color:#fff}
+.tab[data-filter="heating"][aria-selected="true"]{background:var(--copper)}
+.services{background:var(--mist)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.svc-grid.single{grid-template-columns:1fr}
+.svc-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 34px 18px;border-top:6px solid var(--teal)}
+.svc-panel[data-trade="heating"]{border-top-color:var(--copper)}
+.svc-panel[hidden]{display:none}
+.svc-title{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.svc-title h3{font-size:28px;font-weight:600}
+.svc-badge{font-family:var(--head);font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.svc-panel[data-trade="plumbing"] .svc-badge{background:#E3EFF2;color:var(--teal)}
+.svc-panel[data-trade="heating"] .svc-badge{background:#FBEAE2;color:#9A3F18}
+.svc-list li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.svc-list li:first-child{border-top:0}
+.svc-num{font-family:var(--head);font-weight:600;font-size:15px;width:44px;height:44px;border-radius:12px;display:grid;place-items:center}
+.svc-panel[data-trade="plumbing"] .svc-num{background:#E3EFF2;color:var(--teal)}
+.svc-panel[data-trade="heating"] .svc-num{background:#FBEAE2;color:#9A3F18}
+.svc-list h4{font-size:19.5px;font-weight:600;margin-bottom:4px}
+.svc-list p{color:var(--slate);font-size:16.5px}
+.svc-grid.single .svc-list{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.svc-grid.single .svc-list li:nth-child(2){border-top:0}
+.svc-note{margin-top:26px;color:var(--slate);font-size:16px}
+.svc-note a{color:var(--teal);font-weight:700}
+
+/* Process strip */
+.process{background:var(--strip);padding:56px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process-row{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:24px}
+.step{display:flex;align-items:center;gap:16px}
+.step-num{font-family:var(--head);font-weight:700;font-size:18px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;flex:none}
+.step:last-child .step-num{background:var(--copper)}
+.step h3{font-size:20px;font-weight:600;color:var(--teal-dark)}
+.step p{font-size:15.5px;color:var(--slate)}
+.step a{color:var(--teal-dark);text-decoration:none}
+.step a:hover{text-decoration:underline}
+.arrow{width:100%;min-width:40px;height:2px;background:#B9CDD2;position:relative}
+.arrow::after{content:"";position:absolute;right:-1px;top:50%;width:9px;height:9px;border-top:2px solid #8FA9B0;border-right:2px solid #8FA9B0;transform:translateY(-50%) rotate(45deg)}
+
+/* Reviews & Contact */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{border-radius:20px;padding:44px;display:flex;flex-direction:column;align-items:flex-start}
+.card-reviews{background:var(--mist);border:1px solid var(--line)}
+.card-contact{background:var(--teal);color:#fff}
+.card h2{font-size:clamp(28px,2.8vw,36px);margin-bottom:14px}
+.card-contact h2{color:#fff}
+.score{display:flex;align-items:baseline;gap:14px;margin:10px 0 6px}
+.score b{font-family:var(--head);font-size:72px;font-weight:700;line-height:1;color:var(--teal-dark)}
+.score .stars{font-size:26px;color:#C98A12}
+.card p{color:var(--slate);font-size:17.5px;max-width:42ch}
+.card .btn{margin-top:28px}
+.big-phone{font-family:var(--head);font-weight:700;font-size:clamp(38px,4vw,54px);color:#fff;text-decoration:none;letter-spacing:-0.01em;margin:8px 0 18px;border-bottom:3px solid var(--copper-light);line-height:1.15}
+.big-phone:hover{color:var(--copper-text)}
+.contact-meta{display:grid;gap:14px;width:100%;margin-top:6px}
+.contact-meta div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)}
+.contact-meta dt,.contact-meta .lbl{font-family:var(--head);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--copper-text);padding-top:3px}
+.card-contact .contact-meta p,.card-contact p.addr{color:#E8F1F3}
+.card-contact > p.intro{color:#E8F1F3}
+
+/* Footer */
+.site-footer{background:var(--teal-dark);color:#E8F1F3;padding:40px 0 28px}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.footer-brand{font-family:var(--head);font-weight:600;font-size:20px;color:#fff;display:flex;align-items:center;gap:12px}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;font-weight:600}
+.footer-links a{color:#fff;text-decoration:none}
+.footer-links a:hover{text-decoration:underline;text-decoration-color:var(--copper-light);text-underline-offset:4px}
+.footer-note{margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;color:#C9DEE3}
+
+/* Mobile */
+@media (max-width:980px){
+  .menu-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:4px;padding:12px 24px 22px;box-shadow:0 16px 30px rgba(10,54,66,.08);display:none}
+  .nav.open{display:flex}
+  .nav a.nav-link{padding:13px 4px;font-size:18px;border-bottom:1px solid var(--line)}
+  .nav .btn{margin-top:12px}
+  .site-header .header-row{position:relative}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-left{justify-content:center}
+  .hero-left-inner{width:100%;padding:56px 24px 52px}
+  .hero-right{justify-content:center}
+  .hero-right-inner{width:100%;padding:48px 24px 52px}
+  .process-row{grid-template-columns:1fr;gap:22px}
+  .arrow{display:none}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .section{padding:64px 0}
+  .svc-grid{grid-template-columns:1fr;gap:20px}
+  .svc-grid.single .svc-list{grid-template-columns:1fr}
+  .svc-grid.single .svc-list li:nth-child(2){border-top:1px solid var(--line)}
+  .svc-panel{padding:26px 22px 10px}
+  .tabs{width:100%;justify-content:space-between}
+  .tab{flex:1;padding:10px 8px;font-size:15px}
+  .section-head{margin-bottom:28px}
+  .card{padding:32px 24px}
+  .contact-meta div{grid-template-columns:1fr;gap:4px}
+  .brand{font-size:18px}
+}
+@media (max-width:400px){
+  .brand{font-size:16.5px;gap:9px}
+  .hero-actions .btn{width:100%}
+  .cap{grid-template-columns:1fr;padding:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="Wallace Plumbing &amp; Heating LLC, home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+      <span>Wallace Plumbing &amp; Heating</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#how-it-works">How It Works</a>
+      <a class="nav-link" href="#reviews">Reviews</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <a class="btn btn-teal" href="tel:6086272900">Call (608) 627-2900</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-left">
+      <div class="hero-left-inner">
+        <p class="eyebrow">Viola, WI · 317 E Wisconsin St</p>
+        <h1 id="hero-title">Plumbing &amp; heating help when your home needs it.</h1>
+        <p class="lead">Wallace Plumbing &amp; Heating LLC is a local plumbing and heating business on East Wisconsin Street in Viola, Wisconsin.</p>
+        <div class="hero-actions">
+          <a class="btn btn-teal" href="tel:6086272900">Call (608) 627-2900</a>
+          <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=317+E+Wisconsin+St%2C+Viola%2C+WI+54664" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-right-inner">
+        <div class="cap cap-plumbing">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/></svg>
+          </div>
+          <div>
+            <span class="cap-tag">Trade 01</span>
+            <h2>Plumbing</h2>
+            <p>Leaks, pipes, fixtures, water heaters, and drains for homes in and around Viola.</p>
+          </div>
+        </div>
+        <div class="cap cap-heating">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c3.3 0 6-2.5 6-5.8 0-2.4-1.4-4-2.6-5.4-.3 1.3-1 2.2-1.9 2.7.3-3.2-1.2-6.3-4-8.5.2 2.6-.8 4.4-2.3 6.1C5.8 11.7 6 13.3 6 15.2 6 18.5 8.7 21 12 21z"/></svg>
+          </div>
+          <div>
+            <span class="cap-tag">Trade 02</span>
+            <h2>Heating</h2>
+            <p>Furnace repair, heating maintenance, thermostats, and seasonal checkups.</p>
+          </div>
+        </div>
+        <a class="rating-bar" href="https://www.google.com/maps?cid=14925524882567049604" target="_blank" rel="noopener" aria-label="Rated 4.4 stars from 10 Google reviews. View on Google Maps">
+          <span class="rb-left"><span class="stars" aria-hidden="true">★★★★☆</span><span>4.4 ★ · 10 Google Reviews</span></span>
+          <span class="rb-link">View on Google Maps</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Services</p>
+          <h2 id="services-title">Two trades, one local call.</h2>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Filter services by trade">
+          <button class="tab" role="tab" id="tab-all" aria-controls="panel-plumbing panel-heating" aria-selected="true" data-filter="all" type="button">All Services</button>
+          <button class="tab" role="tab" id="tab-plumbing" aria-controls="panel-plumbing" aria-selected="false" tabindex="-1" data-filter="plumbing" type="button">Plumbing</button>
+          <button class="tab" role="tab" id="tab-heating" aria-controls="panel-heating" aria-selected="false" tabindex="-1" data-filter="heating" type="button">Heating</button>
+        </div>
+      </div>
+
+      <div class="svc-grid" id="svc-grid">
+        <article class="svc-panel" id="panel-plumbing" data-trade="plumbing" role="tabpanel" aria-labelledby="tab-plumbing">
+          <div class="svc-title"><h3>Plumbing</h3><span class="svc-badge">Water &amp; Pipes</span></div>
+          <ul class="svc-list">
+            <li><span class="svc-num" aria-hidden="true">01</span><div><h4>Leak &amp; Pipe Repair</h4><p>Dripping fixtures, leaking supply lines, and damaged pipes tracked down and repaired.</p></div></li>
+            <li><span class="svc-num" aria-hidden="true">02</span><div><h4>Faucet, Sink &amp; Fixture Installation</h4><p>Replacing or installing faucets, sinks, and everyday bathroom and kitchen fixtures.</p></div></li>
+            <li><span class="svc-num" aria-hidden="true">03</span><div><h4>Water Heater Service &amp; Replacement</h4><p>Help when the hot water runs out, plus service and replacement of water heaters.</p></div></li>
+            <li><span class="svc-num" aria-hidden="true">04</span><div><h4>Drain &amp; Line Clearing</h4><p>Slow or clogged drains and lines cleared so water flows the way it should.</p></div></li>
+          </ul>
+        </article>
+
+        <article class="svc-panel" id="panel-heating" data-trade="heating" role="tabpanel" aria-labelledby="tab-heating">
+          <div class="svc-title"><h3>Heating</h3><span class="svc-badge">Warmth &amp; Comfort</span></div>
+          <ul class="svc-list">
+            <li><span class="svc-num" aria-hidden="true">01</span><div><h4>Furnace Inspection &amp; Repair</h4><p>Furnaces that won't start, run unevenly, or blow cold air checked and repaired.</p></div></li>
+            <li><span class="svc-num" aria-hidden="true">02</span><div><h4>Heating System Maintenance</h4><p>Routine upkeep to keep your heating system running reliably through the cold months.</p></div></li>
+            <li><span class="svc-num" aria-hidden="true">03</span><div><h4>Thermostat &amp; Controls Service</h4><p>Thermostats and heating controls that aren't reading or responding correctly looked at and serviced.</p></div></li>
+            <li><span class="svc-num" aria-hidden="true">04</span><div><h4>Seasonal Heating Checkups</h4><p>A check of your heating system before winter so small issues can be caught early.</p></div></li>
+          </ul>
+        </article>
+      </div>
+      <p class="svc-note">Not sure what you need? Call <a href="tel:6086272900">(608) 627-2900</a> and describe the problem.</p>
+    </div>
+  </section>
+
+  <section class="process" id="how-it-works" aria-labelledby="process-title">
+    <div class="wrap">
+      <h2 id="process-title" class="skip" style="position:static;clip:rect(0 0 0 0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;left:auto">How It Works</h2>
+      <div class="process-row">
+        <div class="step"><span class="step-num" aria-hidden="true">01</span><div><h3><a href="tel:6086272900">Call (608) 627-2900</a></h3><p>Tell us what's going on with your plumbing or heating.</p></div></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="step"><span class="step-num" aria-hidden="true">02</span><div><h3>Schedule a Visit</h3><p>Pick a time that works and ask about current availability.</p></div></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="step"><span class="step-num" aria-hidden="true">03</span><div><h3>Straightforward Service</h3><p>Get clear answers and the work your home needs.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap split">
+      <div class="card card-reviews">
+        <p class="kicker">Google Reviews</p>
+        <h2 id="reviews-title">Rated by customers on Google</h2>
+        <div class="score" aria-label="4.4 out of 5 stars"><b>4.4</b><span class="stars" aria-hidden="true">★★★★☆</span></div>
+        <p>Wallace Plumbing &amp; Heating LLC holds a <strong>4.4 ★ rating across 10 Google reviews</strong>. Read what customers have shared directly on Google.</p>
+        <a class="btn btn-teal" href="https://www.google.com/maps?cid=14925524882567049604" target="_blank" rel="noopener">Read Reviews on Google</a>
+      </div>
+      <div class="card card-contact" id="contact">
+        <p class="kicker" style="color:var(--copper-text)">Contact</p>
+        <h2>Call to Schedule Service</h2>
+        <p class="intro">The quickest way to reach Wallace Plumbing &amp; Heating is by phone.</p>
+        <a class="big-phone" href="tel:6086272900">(608) 627-2900</a>
+        <div class="contact-meta">
+          <div><span class="lbl">Address</span><p class="addr">317 E Wisconsin St, Viola, WI 54664</p></div>
+          <div><span class="lbl">Hours</span><p>Please call (608) 627-2900 for current hours and scheduling.</p></div>
+        </div>
+        <a class="btn btn-white" href="https://www.google.com/maps?cid=14925524882567049604" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>Wallace Plumbing &amp; Heating LLC</div>
+      <div class="footer-links">
+        <span>317 E Wisconsin St, Viola, WI 54664</span>
+        <a href="tel:6086272900">(608) 627-2900</a>
+        <a href="https://www.google.com/maps?cid=14925524882567049604" target="_blank" rel="noopener">Google Maps</a>
+      </div>
+    </div>
+    <p class="footer-note">Preview website concept for Wallace Plumbing &amp; Heating LLC. Details shown are from the business's public Google listing.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('site-nav');
+  function setMenu(open){
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  toggle.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); toggle.focus(); } });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 980) setMenu(false); });
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var grid = document.getElementById('svc-grid');
+  var panels = { plumbing: document.getElementById('panel-plumbing'), heating: document.getElementById('panel-heating') };
+  function apply(filter){
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-filter') === filter;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.plumbing.hidden = !(filter === 'all' || filter === 'plumbing');
+    panels.heating.hidden = !(filter === 'all' || filter === 'heating');
+    grid.classList.toggle('single', filter !== 'all');
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ apply(t.getAttribute('data-filter')); });
+    t.addEventListener('keydown', function(e){
+      var n = null;
+      if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
+      if (e.key === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+      if (e.key === 'Home') n = 0;
+      if (e.key === 'End') n = tabs.length - 1;
+      if (n !== null) { e.preventDefault(); tabs[n].focus(); apply(tabs[n].getAttribute('data-filter')); }
+    });
+  });
+  apply('all');
+})();
+</script>
+</body>
+</html>
